@@ -1,0 +1,180 @@
+{
+  "device": {
+    "name": "SSD1306",
+    "manufacturer": "Solomon Systech",
+    "bus": "i2c",
+    "i2c_addresses": ["0x3C", "0x3D"],
+    "register_address_bits": 8,
+    "byte_order": "big",
+    "control_byte_command": "0x00",
+    "control_byte_data": "0x40"
+  },
+  "registers": [],
+  "commands": [
+    {
+      "name": "SET_CONTRAST",
+      "opcode": "0x81",
+      "args": [{"name": "contrast", "description": "Contrast step 0 to 255. Reset value 0x7F."}],
+      "description": "Set contrast control. Higher values give a brighter display.",
+      "source_page": 0
+    },
+    {
+      "name": "DISPLAY_RESUME_RAM",
+      "opcode": "0xA4",
+      "args": [],
+      "description": "Entire display ON, output follows the GDDRAM contents. Reset default.",
+      "source_page": 0
+    },
+    {
+      "name": "DISPLAY_ALL_ON",
+      "opcode": "0xA5",
+      "args": [],
+      "description": "Entire display ON, output ignores the GDDRAM contents.",
+      "source_page": 0
+    },
+    {
+      "name": "SET_NORMAL_DISPLAY",
+      "opcode": "0xA6",
+      "args": [],
+      "description": "Normal display: a 1 in GDDRAM lights the pixel. Reset default.",
+      "source_page": 0
+    },
+    {
+      "name": "SET_INVERSE_DISPLAY",
+      "opcode": "0xA7",
+      "args": [],
+      "description": "Inverse display: a 0 in GDDRAM lights the pixel.",
+      "source_page": 0
+    },
+    {
+      "name": "DISPLAY_OFF",
+      "opcode": "0xAE",
+      "args": [],
+      "description": "Display OFF (sleep mode). Reset default.",
+      "source_page": 0
+    },
+    {
+      "name": "DISPLAY_ON",
+      "opcode": "0xAF",
+      "args": [],
+      "description": "Display ON in normal mode.",
+      "source_page": 0
+    },
+    {
+      "name": "SET_MEMORY_ADDRESSING_MODE",
+      "opcode": "0x20",
+      "args": [{"name": "mode", "description": "0 horizontal, 1 vertical, 2 page addressing (reset default)."}],
+      "description": "Set memory addressing mode.",
+      "source_page": 0
+    },
+    {
+      "name": "SET_COLUMN_ADDRESS",
+      "opcode": "0x21",
+      "args": [
+        {"name": "start", "description": "First column, 0 to 127."},
+        {"name": "end", "description": "Last column, 0 to 127."}
+      ],
+      "description": "Set the column window. Only for horizontal or vertical addressing mode.",
+      "source_page": 0
+    },
+    {
+      "name": "SET_PAGE_ADDRESS",
+      "opcode": "0x22",
+      "args": [
+        {"name": "start", "description": "First page, 0 to 7."},
+        {"name": "end", "description": "Last page, 0 to 7."}
+      ],
+      "description": "Set the page window. Only for horizontal or vertical addressing mode.",
+      "source_page": 0
+    },
+    {
+      "name": "SET_SEGMENT_REMAP_NORMAL",
+      "opcode": "0xA0",
+      "args": [],
+      "description": "Column address 0 is mapped to SEG0. Reset default.",
+      "source_page": 0
+    },
+    {
+      "name": "SET_SEGMENT_REMAP_FLIPPED",
+      "opcode": "0xA1",
+      "args": [],
+      "description": "Column address 127 is mapped to SEG0 (mirrors left and right).",
+      "source_page": 0
+    },
+    {
+      "name": "SET_MULTIPLEX_RATIO",
+      "opcode": "0xA8",
+      "args": [{"name": "ratio", "description": "MUX ratio minus one, 15 to 63. Use 63 for a 64-row panel."}],
+      "description": "Set multiplex ratio.",
+      "source_page": 0
+    },
+    {
+      "name": "SET_COM_SCAN_NORMAL",
+      "opcode": "0xC0",
+      "args": [],
+      "description": "Scan from COM0 to COM[N-1]. Reset default.",
+      "source_page": 0
+    },
+    {
+      "name": "SET_COM_SCAN_REMAPPED",
+      "opcode": "0xC8",
+      "args": [],
+      "description": "Scan from COM[N-1] to COM0 (flips top and bottom).",
+      "source_page": 0
+    },
+    {
+      "name": "SET_DISPLAY_OFFSET",
+      "opcode": "0xD3",
+      "args": [{"name": "offset", "description": "Vertical shift by COM, 0 to 63."}],
+      "description": "Set display offset.",
+      "source_page": 0
+    },
+    {
+      "name": "SET_CLOCK_DIVIDE",
+      "opcode": "0xD5",
+      "args": [{"name": "setting", "description": "Bits 3:0 divide ratio minus one, bits 7:4 oscillator frequency. Reset 0x80."}],
+      "description": "Set display clock divide ratio and oscillator frequency.",
+      "source_page": 0
+    },
+    {
+      "name": "SET_PRECHARGE_PERIOD",
+      "opcode": "0xD9",
+      "args": [{"name": "period", "description": "Bits 3:0 phase 1, bits 7:4 phase 2, in display clocks. Reset 0x22."}],
+      "description": "Set pre-charge period.",
+      "source_page": 0
+    },
+    {
+      "name": "SET_COM_PINS_CONFIG",
+      "opcode": "0xDA",
+      "args": [{"name": "config", "description": "0x02 sequential, 0x12 alternative (reset default). Use 0x12 for 128x64."}],
+      "description": "Set COM pins hardware configuration.",
+      "source_page": 0
+    },
+    {
+      "name": "SET_VCOMH_DESELECT_LEVEL",
+      "opcode": "0xDB",
+      "args": [{"name": "level", "description": "0x00 0.65 Vcc, 0x20 0.77 Vcc (reset default), 0x30 0.83 Vcc."}],
+      "description": "Set VCOMH deselect level.",
+      "source_page": 0
+    },
+    {
+      "name": "CHARGE_PUMP",
+      "opcode": "0x8D",
+      "args": [{"name": "setting", "description": "0x14 enable the charge pump, 0x10 disable it. Enable it before DISPLAY_ON."}],
+      "description": "Charge pump setting.",
+      "source_page": 0
+    },
+    {
+      "name": "NOP",
+      "opcode": "0xE3",
+      "args": [],
+      "description": "No operation.",
+      "source_page": 0
+    }
+  ],
+  "uncertainties": [
+    "A subset: the commands needed to initialise the panel and write the whole screen in horizontal addressing mode.",
+    "Commands that carry a parameter inside the opcode are not listed: lower column start 0x00-0x0F, higher column start 0x10-0x1F, display start line 0x40-0x7F and page start 0xB0-0xB7.",
+    "Scrolling commands (0x26, 0x27, 0x29, 0x2A, 0x2E, 0x2F, 0xA3) are not listed."
+  ]
+}

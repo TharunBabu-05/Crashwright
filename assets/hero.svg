@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Crashwright</title>
+  <desc id="desc">A raw ESP32 panic dump goes into the Crashwright MCP server together with a linker map and comes out as function names with offsets</desc>
+  <defs>
+    <linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="700" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="0.5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#ff9900"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1400 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="420" rx="28"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090d1c"/><stop offset="1" stop-color="#10172f"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045"/></pattern>
+    <radialGradient id="glowP"><stop offset="0" stop-color="#7c3aed" stop-opacity="0.5"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowC"><stop offset="0" stop-color="#06b6d4" stop-opacity="0.35"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowO"><stop offset="0" stop-color="#ff9900" stop-opacity="0.32"/><stop offset="1" stop-color="#ff9900" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="420" fill="url(#bg)"/><rect width="1200" height="420" fill="url(#grid)"/>
+    <circle cx="180" cy="60" r="250" fill="url(#glowP)"><animate attributeName="cx" values="180;320;180" dur="14s" repeatCount="indefinite"/></circle>
+    <circle cx="620" cy="440" r="240" fill="url(#glowC)"><animate attributeName="cy" values="440;380;440" dur="11s" repeatCount="indefinite"/></circle>
+    <circle cx="1050" cy="70" r="230" fill="url(#glowO)"><animate attributeName="cx" values="1050;930;1050" dur="16s" repeatCount="indefinite"/></circle>
+    <rect width="1200" height="5" fill="url(#flow)"/>
+
+    <text x="600" y="108" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="88" font-weight="800" letter-spacing="-1" fill="url(#flow)">Crashwright</text>
+    <text x="600" y="156" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600" fill="#e6edf3">An MCP server that turns a crash dump and a linker map into function names.</text>
+    <text x="600" y="190" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#8b949e">MCP  ·  KIRO  ·  AWS LAMBDA  ·  AMAZON S3  ·  CLOUDWATCH</text>
+
+    <!-- raw dump -->
+    <g>
+      <rect x="56" y="232" width="334" height="156" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.4"/>
+      <circle cx="76" cy="250" r="5" fill="#f85149"><animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/></circle>
+      <text x="90" y="254" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#8b949e" letter-spacing="1.2">SERIAL CONSOLE</text>
+      <text x="76.0" y="282.0" font-family="Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#ff7b72">Guru Meditation Error: Core  1</text><text x="76.0" y="298.5" font-family="Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#ff7b72">panic'ed (LoadProhibited)</text><text x="76.0" y="315.0" font-family="Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#8b949e">EXCCAUSE: 0x0000001c</text><text x="76.0" y="331.5" font-family="Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#ffb347">EXCVADDR: 0x00000010</text><text x="76.0" y="348.0" font-family="Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#c9d1d9">Backtrace: 0x400d0140:0x3ffb4f40</text><text x="151.9" y="364.5" font-family="Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#c9d1d9">0x800d008e:0x3ffb4f60</text><text x="151.9" y="381.0" font-family="Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#c9d1d9">0x800d0030:0x3ffb4f90</text>
+    </g>
+
+    <!-- server -->
+    <g>
+      <rect x="492" y="246" width="216" height="128" rx="18" fill="#161b22" stroke="url(#flow)" stroke-width="2.4"/>
+      <text x="600" y="290" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" fill="#e6edf3">crashwright</text>
+      <text x="600" y="314" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8b949e">8 read-only MCP tools</text>
+      <rect x="520" y="332" width="160" height="26" rx="13" fill="#0d1117" stroke="#30363d"/>
+      <text x="600" y="349" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#ffb347">app.map</text>
+    </g>
+
+    <!-- answer -->
+    <g>
+      <rect x="804" y="232" width="340" height="156" rx="14" fill="#0d1117" stroke="#3fb950" stroke-opacity="0.7" stroke-width="1.4"/>
+      <circle cx="824" cy="250" r="5" fill="#3fb950"/>
+      <text x="838" y="254" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#8b949e" letter-spacing="1.2">DECODED</text>
+      <text x="830" y="276" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c9d1d9">LoadProhibited, NULL pointer + 0x10</text>
+      <text x="830" y="292" font-family="Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700" fill="#e6edf3">parse_packet+0x38</text><text x="1008" y="292" font-family="Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#8b949e">proto.c.obj</text><text x="830" y="316" font-family="Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700" fill="#e6edf3">sensor_read+0x16</text><text x="1008" y="316" font-family="Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#8b949e">sensor.c.obj</text><text x="830" y="340" font-family="Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700" fill="#e6edf3">app_main+0x10</text><text x="1008" y="340" font-family="Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#8b949e">main.c.obj</text>
+      <text x="830" y="368" font-family="Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace" font-size="11" fill="#6e7681">libmain.a objects, resolved by section name</text>
+    </g>
+
+    <path d="M390 310C430 310 450 310 492 310" fill="none" stroke="#30363d" stroke-width="1.8" stroke-dasharray="4 6"/>
+    <path d="M708 310C750 310 770 310 804 310" fill="none" stroke="#30363d" stroke-width="1.8" stroke-dasharray="4 6"/>
+    <circle r="5" fill="#22d3ee"><animateMotion dur="1.8s" repeatCount="indefinite" path="M390 310C430 310 450 310 492 310"/></circle>
+    <circle r="5" fill="#a78bfa"><animateMotion dur="1.8s" begin="0.9s" repeatCount="indefinite" path="M390 310C430 310 450 310 492 310"/></circle>
+    <circle r="5" fill="#ff9900"><animateMotion dur="1.4s" repeatCount="indefinite" path="M708 310C750 310 770 310 804 310"/></circle>
+    <circle r="5" fill="#22d3ee"><animateMotion dur="1.4s" begin="0.7s" repeatCount="indefinite" path="M708 310C750 310 770 310 804 310"/></circle>
+  </g>
+</svg>

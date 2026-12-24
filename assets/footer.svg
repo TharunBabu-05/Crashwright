@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title">
+  <title id="title">Crashwright: the model reads the answer, the parser finds it</title>
+  <defs>
+    <linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="700" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="0.5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#ff9900"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1400 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient></defs>
+  <path fill="url(#flow)" opacity="0.35"><animate attributeName="d" dur="10s" repeatCount="indefinite"
+    values="M0 70Q150 40 300 70T600 70T900 70T1200 70V150H0Z;M0 70Q150 100 300 70T600 70T900 70T1200 70V150H0Z;M0 70Q150 40 300 70T600 70T900 70T1200 70V150H0Z"/></path>
+  <path fill="url(#flow)" opacity="0.85"><animate attributeName="d" dur="7s" repeatCount="indefinite"
+    values="M0 95Q150 120 300 95T600 95T900 95T1200 95V150H0Z;M0 95Q150 70 300 95T600 95T900 95T1200 95V150H0Z;M0 95Q150 120 300 95T600 95T900 95T1200 95V150H0Z"/></path>
+  <text x="600" y="132" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#0d1117" letter-spacing="1.5">THE PARSER FINDS THE ANSWER  ·  THE MODEL EXPLAINS IT  ·  NOTHING IS WRITTEN</text>
+</svg>

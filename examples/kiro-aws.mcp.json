@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "crashwright-aws": {
+      "url": "https://YOUR-FUNCTION-URL.lambda-url.YOUR-REGION.on.aws/mcp",
+      "headers": { "Authorization": "Bearer ${CRASHWRIGHT_TOKEN}" },
+      "autoApprove": ["list_artifacts", "map_summary", "map_diff", "map_lookup", "map_find", "decode_esp_panic", "decode_cortexm_fault", "decode_register"]
+    }
+  }
+}

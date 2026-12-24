@@ -1,0 +1,12 @@
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x400d0158  RA      : 0x400d00a2  SP      : 0x3ffb4f40  GP      : 0x3ffb0100  
+TP      : 0x3ffb4f50  T0      : 0x40000000  T1      : 0x0000000f  T2      : 0x00000001  
+S0/FP   : 0x3ffb4f90  S1      : 0x00000000  A0      : 0x00000000  A1      : 0x00000008  
+MSTATUS : 0x00001881  MTVEC   : 0x40380001  MCAUSE  : 0x00000007  MTVAL   : 0x00000004  
+MHARTID : 0x00000000
+
+Stack memory:
+3ffb4f40: 0x00000000 0x400d00a2 0x3ffb4f90 0x00000001 0x3ffb0040 0x400d0036 0x00000000 0x3ffb0000
+3ffb4f60: 0x400d02a1 0x00000000 0x00000010 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000

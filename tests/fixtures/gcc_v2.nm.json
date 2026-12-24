@@ -1,0 +1,26 @@
+{
+ "bufbss": {
+  "address": 5368741984,
+  "type": "D"
+ },
+ "checksum": {
+  "address": 5368741600,
+  "type": "T"
+ },
+ "compute": {
+  "address": 5368741664,
+  "type": "T"
+ },
+ "crc_lut": {
+  "address": 5368746080,
+  "type": "D"
+ },
+ "main": {
+  "address": 5368741696,
+  "type": "T"
+ },
+ "table": {
+  "address": 5368746592,
+  "type": "D"
+ }
+}

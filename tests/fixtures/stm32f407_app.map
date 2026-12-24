@@ -1,0 +1,152 @@
+Archive member included to satisfy reference by file (symbol)
+
+c:/st/gnu-tools-for-stm32/lib/gcc/arm-none-eabi/12.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                              Core/Src/ring.o (__aeabi_uldivmod)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 Core/Src/syscalls.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+RAM              0x20000000         0x00020000         xrw
+FLASH            0x08000000         0x00100000         xr
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD Core/Src/main.o
+LOAD Core/Src/stm32f4xx_it.o
+LOAD Core/Src/uart_cmd.o
+LOAD Core/Src/sensor.o
+LOAD Core/Src/system_stm32f4xx.o
+LOAD startup/startup_stm32f407xx.o
+LOAD c:/st/gnu-tools-for-stm32/lib/gcc/arm-none-eabi/12.3.1/thumb/v7e-m+fp/hard\libgcc.a
+                0x20020000                _estack = (ORIGIN (RAM) + LENGTH (RAM))
+                0x00000200                _Min_Heap_Size = 0x200
+                0x00000400                _Min_Stack_Size = 0x400
+
+.isr_vector     0x08000000      0x198
+                0x08000000                . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x08000000      0x198 startup/startup_stm32f407xx.o
+                0x08000000                g_pfnVectors
+                0x08000198                . = ALIGN (0x4)
+
+.text           0x08000198     0x1188
+                0x08000198                . = ALIGN (0x4)
+ *(.text)
+ .text          0x08000198       0x10 c:/st/gnu-tools-for-stm32/lib/gcc/arm-none-eabi/12.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ *(.text*)
+ .text.Reset_Handler
+                0x080001a8       0x50 startup/startup_stm32f407xx.o
+                0x080001a8                Reset_Handler
+ .text.Default_Handler
+                0x080001f8        0x2 startup/startup_stm32f407xx.o
+                0x080001f8                RTC_Alarm_IRQHandler
+                0x080001f8                TIM2_IRQHandler
+                0x080001f8                USART2_IRQHandler
+ *fill*         0x080001fa        0x2
+ .text.main     0x080001fc      0x1a0 Core/Src/main.o
+                0x080001fc                main
+ .text.HardFault_Handler
+                0x0800039c        0x8 Core/Src/stm32f4xx_it.o
+                0x0800039c                HardFault_Handler
+ .text.uart_cmd_parse
+                0x080003a4      0x2f4 Core/Src/uart_cmd.o
+                0x080003a4                uart_cmd_parse
+ .text.uart_cmd_dispatch
+                0x08000698      0x1c0 Core/Src/uart_cmd.o
+                0x08000698                uart_cmd_dispatch
+ .text.sensor_poll
+                0x08000858      0x120 Core/Src/sensor.o
+                0x08000858                sensor_poll
+ .text.sensor_filter
+                0x08000978       0x90 Core/Src/sensor.o
+ .text.SystemInit
+                0x08000a08       0x60 Core/Src/system_stm32f4xx.o
+                0x08000a08                SystemInit
+ .text.__aeabi_uldivmod
+                0x08000a68      0x7d0 c:/st/gnu-tools-for-stm32/lib/gcc/arm-none-eabi/12.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x08000a68                __aeabi_uldivmod
+ *(.glue_7)
+ .glue_7        0x08001238        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x08001238        0x0 linker stubs
+ *(.eh_frame)
+                0x08001320                . = ALIGN (0x4)
+                0x08001320                _etext = .
+
+.rodata         0x08001320      0x1f4
+                0x08001320                . = ALIGN (0x4)
+ *(.rodata)
+ *(.rodata*)
+ .rodata.str1.4
+                0x08001320       0xb8 Core/Src/uart_cmd.o
+ .rodata.cmd_table
+                0x080013d8      0x13c Core/Src/uart_cmd.o
+                0x08001514                . = ALIGN (0x4)
+
+.ARM.extab      0x08001514        0x0
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+
+.ARM            0x08001514        0x8
+                0x08001514                __exidx_start = .
+ *(.ARM.exidx*)
+ .ARM.exidx     0x08001514        0x8 c:/st/gnu-tools-for-stm32/lib/gcc/arm-none-eabi/12.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x0800151c                __exidx_end = .
+
+.data           0x20000000       0x14 load address 0x0800151c
+                0x20000000                . = ALIGN (0x4)
+                0x20000000                _sdata = .
+ *(.data)
+ *(.data*)
+ .data.SystemCoreClock
+                0x20000000        0x4 Core/Src/system_stm32f4xx.o
+                0x20000000                SystemCoreClock
+ .data.uart_baud
+                0x20000004        0x4 Core/Src/uart_cmd.o
+                0x20000004                uart_baud
+ .data.sensor_gain
+                0x20000008        0xc Core/Src/sensor.o
+                0x20000014                . = ALIGN (0x4)
+                0x20000014                _edata = .
+
+.bss            0x20000014      0x50c
+                0x20000014                . = ALIGN (0x4)
+                0x20000014                _sbss = .
+                0x20000014                __bss_start__ = _sbss
+ *(.bss)
+ *(.bss*)
+ .bss.rx_buf    0x20000014      0x400 Core/Src/uart_cmd.o
+                0x20000014                rx_buf
+ .bss.sample_window
+                0x20000414      0x100 Core/Src/sensor.o
+                0x20000414                sample_window
+ .bss.rx_len    0x20000514        0x4 Core/Src/uart_cmd.o
+ *(COMMON)
+ COMMON         0x20000518        0x8 Core/Src/main.o
+                0x20000518                g_state
+                0x20000520                . = ALIGN (0x4)
+                0x20000520                _ebss = .
+
+._user_heap_stack
+                0x20000520      0x600
+                0x20000520                . = ALIGN (0x8)
+                0x20000520                PROVIDE (end = .)
+                0x20000520                PROVIDE (_end = .)
+                0x20000720                . = (. + _Min_Heap_Size)
+                0x20000b20                . = (. + _Min_Stack_Size)
+                0x20000b20                . = ALIGN (0x8)
+
+/DISCARD/
+ *(libc.a:*)
+ *(libm.a:*)
+
+.comment        0x00000000       0x44
+ .comment       0x00000000       0x44 Core/Src/main.o
+
+.debug_info     0x00000000     0x4a21
+ .debug_info    0x00000000     0x4a21 Core/Src/main.o
+OUTPUT(app.elf elf32-littlearm)

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crashwright"
+version = "0.1.0"
+description = "An MCP server that turns firmware crash dumps and linker maps into answers: panic decode, Cortex-M fault decode, address lookup and build size diffs. Runs locally over stdio or on AWS Lambda with S3."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+authors = [{ name = "Tharun Babu" }]
+keywords = ["mcp", "model-context-protocol", "firmware", "esp32", "cortex-m", "linker-map", "aws-lambda", "kiro"]
+# No runtime dependencies. boto3 is only needed for the S3 store and is
+# already present in the AWS Lambda Python runtime.
+dependencies = []
+
+[project.optional-dependencies]
+aws = ["boto3>=1.35"]
+
+[project.urls]
+Repository = "https://github.com/TharunBabu-05/Crashwright"
+
+[project.scripts]
+crashwright = "crashwright.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

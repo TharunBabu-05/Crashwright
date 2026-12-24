@@ -1,0 +1,1394 @@
+Archive member included to satisfy reference by file (symbol)
+
+<toolchain>/libmingw32.a(lib64_libmingw32_a-gccmain.o)
+                              <toolchain>/crt2.o (__main)
+<toolchain>/libmingw32.a(lib64_libmingw32_a-natstart.o)
+                              <toolchain>/crt2.o (__native_startup_lock)
+<toolchain>/libmingw32.a(lib64_libmingw32_a-wildcard.o)
+                              <toolchain>/crt2.o (_dowildcard)
+<toolchain>/libmingw32.a(lib64_libmingw32_a-dllargv.o)
+                              <toolchain>/crt2.o (_setargv)
+<toolchain>/libmingw32.a(lib64_libmingw32_a-_newmode.o)
+                              <toolchain>/crt2.o (_newmode)
+<toolchain>/libmingw32.a(lib64_libmingw32_a-xncommod.o)
+                              <toolchain>/crt2.o (_commode)
+<toolchain>/libmingw32.a(lib64_libmingw32_a-cinitexe.o)
+                              <toolchain>/crt2.o (__xc_z)
+<toolchain>/libmingw32.a(lib64_libmingw32_a-merr.o)
+                              <toolchain>/crt2.o (_matherr)
+<toolchain>/libmingw32.a(lib64_libmingw32_a-xthdloc.o)
+                              <toolchain>/crt2.o (__globallocalestatus)
+<toolchain>/libmingw32.a(lib64_libmingw32_a-mingw_helpers.o)
+                              <toolchain>/crt2.o (__mingw_app_type)
+<toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+                              <toolchain>/crt2.o (_pei386_runtime_relocator)
+<toolchain>/libmingw32.a(lib64_libmingw32_a-xtxtmode.o)
+                              <toolchain>/crt2.o (_fmode)
+<toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc-list.o)
+                              <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o) (__RUNTIME_PSEUDO_RELOC_LIST__)
+<toolchain>/libgcc.a(_chkstk_ms.o)
+                              <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o) (___chkstk_ms)
+<toolchain>/libgcc.a(_ctors.o)
+                              <toolchain>/libmingw32.a(lib64_libmingw32_a-gccmain.o) (__DTOR_LIST__)
+<toolchain>/libmingwex.a(lib64_libmingwex_a-__mingw_setusermatherr.o)
+                              <toolchain>/crt2.o (__mingw_setusermatherr)
+<toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_printf.o)
+                              app.o (__mingw_printf)
+<toolchain>/libmingwex.a(lib64_libmingwex_a-CRT_fp10.o)
+                              <toolchain>/crt2.o (_fpreset)
+<toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_printf.o) (__mingw_pformat)
+<toolchain>/libmingwex.a(lib64_libmingwex_a-dmisc.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o) (__freedtoa)
+<toolchain>/libmingwex.a(lib64_libmingwex_a-gdtoa.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o) (__gdtoa)
+<toolchain>/libmingwex.a(lib64_libmingwex_a-gmisc.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-gdtoa.o) (__rshift_D2A)
+<toolchain>/libmingwex.a(lib64_libmingwex_a-misc.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-dmisc.o) (__Balloc_D2A)
+<toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-wcsnlen.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o) (wcsnlen)
+<toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-strnlen.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o) (strnlen)
+<toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-_initterm_e.o)
+                              <toolchain>/crt2.o (_initterm_e)
+<toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p__fmode.o)
+                              <toolchain>/crt2.o (__p__fmode)
+<toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p__commode.o)
+                              <toolchain>/crt2.o (__p__commode)
+<toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p___initenv.o)
+                              <toolchain>/crt2.o (__p___initenv)
+<toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-mingw_lock.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_printf.o) (_lock_file)
+<toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-invalid_parameter_handler.o)
+                              <toolchain>/crt2.o (_set_invalid_parameter_handler)
+<toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-_configthreadlocale.o)
+                              <toolchain>/crt2.o (_configthreadlocale)
+<toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-acrt_iob_func.o)
+                              <toolchain>/crt2.o (__acrt_iob_func)
+<toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-wcrtomb.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o) (wcrtomb)
+<toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-mbrtowc.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o) (mbrtowc)
+<toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-exit.o)
+                              <toolchain>/crt2.o (exit)
+<toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_wcrtomb_cp.o)
+                              <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-wcrtomb.o) (__mingw_wcrtomb_cp)
+<toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_mbrtowc_cp.o)
+                              <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-mbrtowc.o) (__mingw_mbrtowc_cp)
+<toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_isleadbyte_cp.o)
+                              <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_mbrtowc_cp.o) (__mingw_isleadbyte_cp)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs00092.o)
+                              <toolchain>/crt2.o (_XcptFilter)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs00118.o)
+                              <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-wcrtomb.o) (___lc_codepage_func)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs00121.o)
+                              <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-wcrtomb.o) (___mb_cur_max_func)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs00136.o)
+                              <toolchain>/crt2.o (__getmainargs)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs00137.o)
+                              <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p___initenv.o) (__imp___initenv)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs00138.o)
+                              <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-acrt_iob_func.o) (__iob_func)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs00155.o)
+                              <toolchain>/crt2.o (__set_app_type)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs00157.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-__mingw_setusermatherr.o) (__setusermatherr)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs00190.o)
+                              <toolchain>/crt2.o (_amsg_exit)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs00211.o)
+                              <toolchain>/crt2.o (_cexit)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs00231.o)
+                              <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p__commode.o) (__imp__commode)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs00280.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o) (_errno)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs00298.o)
+                              <toolchain>/crt2.o (_exit)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs00332.o)
+                              <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p__fmode.o) (__imp__fmode)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs00335.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-CRT_fp10.o) (__imp__fpreset)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs00423.o)
+                              <toolchain>/crt2.o (_initterm)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs00531.o)
+                              <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-mingw_lock.o) (_lock)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs00926.o)
+                              <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-mingw_lock.o) (_unlock)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs01071.o)
+                              <toolchain>/crt2.o (_crt_atexit)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs01151.o)
+                              <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o) (abort)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs01184.o)
+                              <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-exit.o) (__imp___msvcrt_exit)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs01191.o)
+                              <toolchain>/crt2.o (fflush)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs01206.o)
+                              <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o) (fprintf)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs01208.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o) (fputc)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs01213.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-misc.o) (free)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs01268.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o) (localeconv)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs01275.o)
+                              <toolchain>/crt2.o (malloc)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs01284.o)
+                              <toolchain>/crt2.o (memcpy)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs01315.o)
+                              <toolchain>/crt2.o (setvbuf)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs01337.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o) (strerror)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs01339.o)
+                              <toolchain>/crt2.o (strlen)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs01372.o)
+                              <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o) (vfprintf)
+<toolchain>/libmsvcrt.a(libmsvcrt_defs01400.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o) (wcslen)
+<toolchain>/libmsvcrt.a(libmsvcrt_defh.o)
+                              <toolchain>/libmsvcrt.a(libmsvcrt_defs00092.o) (_head_lib64_libmsvcrt_def_a)
+<toolchain>/libmsvcrt.a(libmsvcrt_deft.o)
+                              <toolchain>/libmsvcrt.a(libmsvcrt_defh.o) (__lib64_libmsvcrt_def_a_iname)
+<toolchain>/libkernel32.a(libkernel32s01595.o)
+                              <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_wcrtomb_cp.o) (__imp_WideCharToMultiByte)
+<toolchain>/libkernel32.a(libkernel32s01542.o)
+                              <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o) (__imp_VirtualQuery)
+<toolchain>/libkernel32.a(libkernel32s01540.o)
+                              <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o) (__imp_VirtualProtect)
+<toolchain>/libkernel32.a(libkernel32s01456.o)
+                              <toolchain>/crt2.o (__imp_Sleep)
+<toolchain>/libkernel32.a(libkernel32s01440.o)
+                              <toolchain>/crt2.o (__imp_SetUnhandledExceptionFilter)
+<toolchain>/libkernel32.a(libkernel32s01069.o)
+                              <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_mbrtowc_cp.o) (__imp_MultiByteToWideChar)
+<toolchain>/libkernel32.a(libkernel32s01017.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-misc.o) (__imp_LeaveCriticalSection)
+<toolchain>/libkernel32.a(libkernel32s00950.o)
+                              <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_isleadbyte_cp.o) (__imp_IsDBCSLeadByteEx)
+<toolchain>/libkernel32.a(libkernel32s00923.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-misc.o) (__imp_InitializeCriticalSection)
+<toolchain>/libkernel32.a(libkernel32s00653.o)
+                              <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o) (__imp_GetLastError)
+<toolchain>/libkernel32.a(libkernel32s00338.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-misc.o) (__imp_EnterCriticalSection)
+<toolchain>/libkernel32.a(libkernel32s00298.o)
+                              <toolchain>/libmingwex.a(lib64_libmingwex_a-misc.o) (__imp_DeleteCriticalSection)
+<toolchain>/libkernel32.a(libkernel32h.o)
+                              <toolchain>/libkernel32.a(libkernel32s01595.o) (_head_lib64_libkernel32_a)
+<toolchain>/libkernel32.a(libkernel32t.o)
+                              <toolchain>/libkernel32.a(libkernel32h.o) (__lib64_libkernel32_a_iname)
+
+Allocating common symbols
+Common symbol       size              file
+
+__mingw_prepare_thread_local_exe_atexit_callback_ptr
+                    0x8               <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-exit.o)
+__dyn_tls_init_callback
+                    0x8               <toolchain>/crt2.o
+__mingw_register_thread_local_exe_atexit_callback_ptr
+                    0x8               <toolchain>/crt2.o
+
+Discarded input sections
+
+ .data          0x0000000000000000        0x0 <toolchain>/crt2.o
+ .rdata         0x0000000000000000       0x10 <toolchain>/crt2.o
+ .drectve       0x0000000000000000       0x8c <toolchain>/crt2.o
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/crt2.o
+ .rdata$.refptr._matherr
+                0x0000000000000000       0x10 <toolchain>/crt2.o
+ .data          0x0000000000000000        0x0 <toolchain>/crtbegin.o
+ .bss           0x0000000000000000        0x0 <toolchain>/crtbegin.o
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/crtbegin.o
+ .text          0x0000000000000000        0x0 app.o
+ .data          0x0000000000000000        0x0 app.o
+ .bss           0x0000000000000000        0x0 app.o
+ .rdata$zzz     0x0000000000000000       0x30 app.o
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingw32.a(lib64_libmingw32_a-gccmain.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-natstart.o)
+ .data          0x0000000000000000       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-natstart.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingw32.a(lib64_libmingw32_a-natstart.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-wildcard.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-wildcard.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingw32.a(lib64_libmingw32_a-wildcard.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-dllargv.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-dllargv.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingw32.a(lib64_libmingw32_a-dllargv.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-_newmode.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-_newmode.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingw32.a(lib64_libmingw32_a-_newmode.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-xncommod.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-xncommod.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingw32.a(lib64_libmingw32_a-xncommod.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-cinitexe.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-cinitexe.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-cinitexe.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingw32.a(lib64_libmingw32_a-cinitexe.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-merr.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-merr.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingw32.a(lib64_libmingw32_a-merr.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-xthdloc.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-xthdloc.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingw32.a(lib64_libmingw32_a-xthdloc.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-mingw_helpers.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-mingw_helpers.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingw32.a(lib64_libmingw32_a-mingw_helpers.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+ .rdata$.refptr.__ImageBase
+                0x0000000000000000       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-xtxtmode.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-xtxtmode.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingw32.a(lib64_libmingw32_a-xtxtmode.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc-list.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc-list.o)
+ .bss           0x0000000000000000       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc-list.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc-list.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libgcc.a(_chkstk_ms.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libgcc.a(_chkstk_ms.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libgcc.a(_ctors.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libgcc.a(_ctors.o)
+ .bss           0x0000000000000000       0x20 <toolchain>/libgcc.a(_ctors.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libgcc.a(_ctors.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmingwex.a(lib64_libmingwex_a-__mingw_setusermatherr.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingwex.a(lib64_libmingwex_a-__mingw_setusermatherr.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_printf.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_printf.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_printf.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmingwex.a(lib64_libmingwex_a-CRT_fp10.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmingwex.a(lib64_libmingwex_a-CRT_fp10.o)
+ .rdata         0x0000000000000000       0x10 <toolchain>/libmingwex.a(lib64_libmingwex_a-CRT_fp10.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingwex.a(lib64_libmingwex_a-CRT_fp10.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmingwex.a(lib64_libmingwex_a-dmisc.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmingwex.a(lib64_libmingwex_a-dmisc.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingwex.a(lib64_libmingwex_a-dmisc.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmingwex.a(lib64_libmingwex_a-gdtoa.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmingwex.a(lib64_libmingwex_a-gdtoa.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingwex.a(lib64_libmingwex_a-gdtoa.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmingwex.a(lib64_libmingwex_a-gmisc.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmingwex.a(lib64_libmingwex_a-gmisc.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingwex.a(lib64_libmingwex_a-gmisc.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmingwex.a(lib64_libmingwex_a-misc.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-wcsnlen.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-wcsnlen.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-wcsnlen.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-strnlen.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-strnlen.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-strnlen.o)
+ .data          0x0000000000000000       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-_initterm_e.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-_initterm_e.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-_initterm_e.o)
+ .data          0x0000000000000000       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p__fmode.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p__fmode.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p__fmode.o)
+ .data          0x0000000000000000       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p__commode.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p__commode.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p__commode.o)
+ .data          0x0000000000000000       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p___initenv.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p___initenv.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p___initenv.o)
+ .data          0x0000000000000000       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-mingw_lock.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-mingw_lock.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-mingw_lock.o)
+ .data          0x0000000000000000       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-invalid_parameter_handler.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-invalid_parameter_handler.o)
+ .data          0x0000000000000000       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-_configthreadlocale.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-_configthreadlocale.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-_configthreadlocale.o)
+ .data          0x0000000000000000       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-acrt_iob_func.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-acrt_iob_func.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-acrt_iob_func.o)
+ .data          0x0000000000000000       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-wcrtomb.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-wcrtomb.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-wcrtomb.o)
+ .data          0x0000000000000000       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-mbrtowc.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-mbrtowc.o)
+ .data          0x0000000000000000       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-exit.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-exit.o)
+ .drectve       0x0000000000000000       0x44 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-exit.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-exit.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_wcrtomb_cp.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_wcrtomb_cp.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_wcrtomb_cp.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_mbrtowc_cp.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_mbrtowc_cp.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_mbrtowc_cp.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_isleadbyte_cp.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_isleadbyte_cp.o)
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_isleadbyte_cp.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00092.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00092.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00118.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00118.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00121.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00121.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00136.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00136.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00137.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00137.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00137.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00138.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00138.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00155.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00155.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00157.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00157.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00190.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00190.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00211.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00211.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00231.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00231.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00231.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00280.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00280.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00298.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00298.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00332.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00332.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00332.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00335.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00335.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00335.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00423.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00423.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00531.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00531.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00926.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs00926.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01071.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01071.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01151.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01151.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01184.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01184.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01184.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01191.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01191.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01206.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01206.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01208.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01208.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01213.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01213.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01268.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01268.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01275.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01275.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01284.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01284.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01315.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01315.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01337.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01337.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01339.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01339.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01372.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01372.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01400.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defs01400.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defh.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defh.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defh.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_deft.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_deft.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_deft.o)
+ .text          0x0000000000000000        0x8 <toolchain>/libkernel32.a(libkernel32s01595.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s01595.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s01595.o)
+ .text          0x0000000000000000        0x8 <toolchain>/libkernel32.a(libkernel32s01542.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s01542.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s01542.o)
+ .text          0x0000000000000000        0x8 <toolchain>/libkernel32.a(libkernel32s01540.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s01540.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s01540.o)
+ .text          0x0000000000000000        0x8 <toolchain>/libkernel32.a(libkernel32s01456.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s01456.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s01456.o)
+ .text          0x0000000000000000        0x8 <toolchain>/libkernel32.a(libkernel32s01440.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s01440.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s01440.o)
+ .text          0x0000000000000000        0x8 <toolchain>/libkernel32.a(libkernel32s01069.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s01069.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s01069.o)
+ .text          0x0000000000000000        0x8 <toolchain>/libkernel32.a(libkernel32s01017.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s01017.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s01017.o)
+ .text          0x0000000000000000        0x8 <toolchain>/libkernel32.a(libkernel32s00950.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s00950.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s00950.o)
+ .text          0x0000000000000000        0x8 <toolchain>/libkernel32.a(libkernel32s00923.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s00923.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s00923.o)
+ .text          0x0000000000000000        0x8 <toolchain>/libkernel32.a(libkernel32s00653.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s00653.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s00653.o)
+ .text          0x0000000000000000        0x8 <toolchain>/libkernel32.a(libkernel32s00338.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s00338.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s00338.o)
+ .text          0x0000000000000000        0x8 <toolchain>/libkernel32.a(libkernel32s00298.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s00298.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32s00298.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32h.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32h.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32h.o)
+ .text          0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32t.o)
+ .data          0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32t.o)
+ .bss           0x0000000000000000        0x0 <toolchain>/libkernel32.a(libkernel32t.o)
+ .text          0x0000000000000000        0x0 <toolchain>/crtend.o
+ .data          0x0000000000000000        0x0 <toolchain>/crtend.o
+ .bss           0x0000000000000000        0x0 <toolchain>/crtend.o
+ .rdata$zzz     0x0000000000000000       0x30 <toolchain>/crtend.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+                0x0000000140000000                __image_base__ = 0x140000000
+                0x0000000000000000                __dll__ = 0x0
+                0x0000000140000000                __ImageBase = 0x140000000
+                0x0000000000001000                __section_alignment__ = 0x1000
+                0x0000000000000200                __file_alignment__ = 0x200
+                0x0000000000000004                __major_os_version__ = 0x4
+                0x0000000000000000                __minor_os_version__ = 0x0
+                0x0000000000000000                __major_image_version__ = 0x0
+                0x0000000000000000                __minor_image_version__ = 0x0
+                0x0000000000000005                __major_subsystem_version__ = 0x5
+                0x0000000000000002                __minor_subsystem_version__ = 0x2
+                0x0000000000000003                __subsystem__ = 0x3
+                0x0000000000200000                __size_of_stack_reserve__ = 0x200000
+                0x0000000000001000                __size_of_stack_commit__ = 0x1000
+                0x0000000000100000                __size_of_heap_reserve__ = 0x100000
+                0x0000000000001000                __size_of_heap_commit__ = 0x1000
+                0x0000000000000000                __loader_flags__ = 0x0
+                0x0000000000000100                __dll_characteristics__ = 0x100
+LOAD <toolchain>/crt2.o
+LOAD <toolchain>/crtbegin.o
+LOAD app.o
+LOAD <toolchain>/libmingw32.a
+LOAD <toolchain>/libgcc.a
+LOAD <toolchain>/libgcc_eh.a
+LOAD <toolchain>/libmingwex.a
+LOAD <toolchain>/libmsvcrt.a
+LOAD <toolchain>/libkernel32.a
+LOAD <toolchain>/libpthread.dll.a
+LOAD <toolchain>/libadvapi32.a
+LOAD <toolchain>/libshell32.a
+LOAD <toolchain>/libuser32.a
+LOAD <toolchain>/libkernel32.a
+LOAD <toolchain>/libmingw32.a
+LOAD <toolchain>/libgcc.a
+LOAD <toolchain>/libgcc_eh.a
+LOAD <toolchain>/libmingwex.a
+LOAD <toolchain>/libmsvcrt.a
+LOAD <toolchain>/libkernel32.a
+LOAD <toolchain>/default-manifest.o
+LOAD <toolchain>/crtend.o
+                0x00000000000002f0                . = SIZEOF_HEADERS
+                0x0000000000001000                . = ALIGN (__section_alignment__)
+
+.text           0x0000000140001000     0x7000
+ *(SORT_NONE(.init))
+ *(.text)
+ .text          0x0000000140001000      0x4c0 <toolchain>/crt2.o
+                0x0000000140001470                WinMainCRTStartup
+                0x0000000140001490                mainCRTStartup
+                0x00000001400014b0                atexit
+ .text          0x00000001400014c0       0x20 <toolchain>/crtbegin.o
+                0x00000001400014c0                __gcc_register_frame
+                0x00000001400014d0                __gcc_deregister_frame
+ .text          0x00000001400014e0       0xd0 <toolchain>/libmingw32.a(lib64_libmingw32_a-gccmain.o)
+                0x00000001400014e0                __do_global_dtors
+                0x0000000140001530                __do_global_ctors
+                0x0000000140001590                __main
+ .text          0x00000001400015b0       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-dllargv.o)
+                0x00000001400015b0                _setargv
+ .text          0x00000001400015c0       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-merr.o)
+                0x00000001400015c0                _matherr
+ .text          0x00000001400015d0      0x5a0 <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+                0x00000001400017d0                _pei386_runtime_relocator
+ .text          0x0000000140001b70       0x40 <toolchain>/libgcc.a(_chkstk_ms.o)
+                0x0000000140001b70                ___chkstk_ms
+ .text          0x0000000140001bb0       0x10 <toolchain>/libmingwex.a(lib64_libmingwex_a-__mingw_setusermatherr.o)
+                0x0000000140001bb0                __mingw_setusermatherr
+ .text          0x0000000140001bc0       0x80 <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_printf.o)
+                0x0000000140001bc0                __mingw_printf
+ .text          0x0000000140001c40       0x20 <toolchain>/libmingwex.a(lib64_libmingwex_a-CRT_fp10.o)
+                0x0000000140001c40                fpreset
+                0x0000000140001c40                _fpreset
+ *fill*         0x0000000140001c60       0x20 
+ .text          0x0000000140001c80     0x2cc0 <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o)
+                0x0000000140003d30                __mingw_pformat
+ .text          0x0000000140004940      0x2c0 <toolchain>/libmingwex.a(lib64_libmingwex_a-dmisc.o)
+                0x0000000140004940                __rv_alloc_D2A
+                0x0000000140004980                __nrv_alloc_D2A
+                0x0000000140004a20                __freedtoa
+                0x0000000140004a40                __quorem_D2A
+ .text          0x0000000140004c00     0x1c00 <toolchain>/libmingwex.a(lib64_libmingwex_a-gdtoa.o)
+                0x0000000140004c00                __gdtoa
+ .text          0x0000000140006800      0x180 <toolchain>/libmingwex.a(lib64_libmingwex_a-gmisc.o)
+                0x0000000140006800                __rshift_D2A
+                0x0000000140006920                __trailz_D2A
+ .text          0x0000000140006980      0xe00 <toolchain>/libmingwex.a(lib64_libmingwex_a-misc.o)
+                0x0000000140006a40                __Balloc_D2A
+                0x0000000140006b40                __Bfree_D2A
+                0x0000000140006bb0                __multadd_D2A
+                0x0000000140006cb0                __i2b_D2A
+                0x0000000140006d70                __mult_D2A
+                0x0000000140006f40                __pow5mult_D2A
+                0x00000001400070c0                __lshift_D2A
+                0x0000000140007200                __cmp_D2A
+                0x0000000140007260                __diff_D2A
+                0x0000000140007450                __b2d_D2A
+                0x0000000140007560                __d2b_D2A
+                0x0000000140007730                __strcp_D2A
+ .text          0x0000000140007780       0x30 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-wcsnlen.o)
+                0x0000000140007780                wcsnlen
+ .text          0x00000001400077b0       0x20 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-strnlen.o)
+                0x00000001400077b0                strnlen
+ .text          0x00000001400077d0       0x40 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-_initterm_e.o)
+                0x00000001400077d0                _initterm_e
+ .text          0x0000000140007810       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p__fmode.o)
+                0x0000000140007810                __p__fmode
+ .text          0x0000000140007820       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p__commode.o)
+                0x0000000140007820                __p__commode
+ .text          0x0000000140007830       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p___initenv.o)
+                0x0000000140007830                __p___initenv
+ .text          0x0000000140007840       0xd0 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-mingw_lock.o)
+                0x0000000140007840                _lock_file
+                0x00000001400078b0                _unlock_file
+ .text          0x0000000140007910       0x20 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-invalid_parameter_handler.o)
+                0x0000000140007910                _get_invalid_parameter_handler
+                0x0000000140007920                _set_invalid_parameter_handler
+ .text          0x0000000140007930       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-_configthreadlocale.o)
+                0x0000000140007930                _configthreadlocale
+ .text          0x0000000140007940       0x20 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-acrt_iob_func.o)
+                0x0000000140007940                __acrt_iob_func
+ .text          0x0000000140007960       0x40 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-wcrtomb.o)
+                0x0000000140007960                wcrtomb
+ .text          0x00000001400079a0       0x60 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-mbrtowc.o)
+                0x00000001400079a0                mbrtowc
+ .text          0x0000000140007a00       0x30 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-exit.o)
+                0x0000000140007a00                exit
+ .text          0x0000000140007a30      0x140 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_wcrtomb_cp.o)
+                0x0000000140007a30                __mingw_wcrtomb_cp
+ .text          0x0000000140007b70      0x280 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_mbrtowc_cp.o)
+                0x0000000140007b70                __mingw_mbrtowc_cp
+ .text          0x0000000140007df0       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_isleadbyte_cp.o)
+                0x0000000140007df0                __mingw_isleadbyte_cp
+ .text          0x0000000140007e00        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00092.o)
+                0x0000000140007e00                _XcptFilter
+ .text          0x0000000140007e08        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00118.o)
+                0x0000000140007e08                ___lc_codepage_func
+ .text          0x0000000140007e10        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00121.o)
+                0x0000000140007e10                ___mb_cur_max_func
+ .text          0x0000000140007e18        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00136.o)
+                0x0000000140007e18                __getmainargs
+ .text          0x0000000140007e20        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00138.o)
+                0x0000000140007e20                __iob_func
+ .text          0x0000000140007e28        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00155.o)
+                0x0000000140007e28                __set_app_type
+ .text          0x0000000140007e30        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00157.o)
+                0x0000000140007e30                __setusermatherr
+ .text          0x0000000140007e38        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00190.o)
+                0x0000000140007e38                _amsg_exit
+ .text          0x0000000140007e40        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00211.o)
+                0x0000000140007e40                _cexit
+ .text          0x0000000140007e48        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00280.o)
+                0x0000000140007e48                _errno
+ .text          0x0000000140007e50        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00298.o)
+                0x0000000140007e50                _exit
+ .text          0x0000000140007e58        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00423.o)
+                0x0000000140007e58                _initterm
+ .text          0x0000000140007e60        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00531.o)
+                0x0000000140007e60                _lock
+ .text          0x0000000140007e68        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00926.o)
+                0x0000000140007e68                _unlock
+ .text          0x0000000140007e70        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01071.o)
+                0x0000000140007e70                _crt_atexit
+ .text          0x0000000140007e78        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01151.o)
+                0x0000000140007e78                abort
+ .text          0x0000000140007e80        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01191.o)
+                0x0000000140007e80                fflush
+ .text          0x0000000140007e88        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01206.o)
+                0x0000000140007e88                fprintf
+ .text          0x0000000140007e90        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01208.o)
+                0x0000000140007e90                fputc
+ .text          0x0000000140007e98        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01213.o)
+                0x0000000140007e98                free
+ .text          0x0000000140007ea0        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01268.o)
+                0x0000000140007ea0                localeconv
+ .text          0x0000000140007ea8        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01275.o)
+                0x0000000140007ea8                malloc
+ .text          0x0000000140007eb0        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01284.o)
+                0x0000000140007eb0                memcpy
+ .text          0x0000000140007eb8        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01315.o)
+                0x0000000140007eb8                setvbuf
+ .text          0x0000000140007ec0        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01337.o)
+                0x0000000140007ec0                strerror
+ .text          0x0000000140007ec8        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01339.o)
+                0x0000000140007ec8                strlen
+ .text          0x0000000140007ed0        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01372.o)
+                0x0000000140007ed0                vfprintf
+ .text          0x0000000140007ed8        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01400.o)
+                0x0000000140007ed8                wcslen
+ *(SORT_BY_NAME(.text$*))
+ .text$checksum
+                0x0000000140007ee0       0x40 app.o
+                0x0000000140007ee0                checksum
+ .text$compute  0x0000000140007f20       0x20 app.o
+                0x0000000140007f20                compute
+ *(.text.*)
+ .text.startup.main
+                0x0000000140007f40       0x50 app.o
+                0x0000000140007f40                main
+ .text.exit     0x0000000140007f90       0x50 <toolchain>/libmingwex.a(lib64_libmingwex_a-misc.o)
+ .text.startup  0x0000000140007fe0       0x10 <toolchain>/crtend.o
+ *(.gnu.linkonce.t.*)
+ *(.glue_7t)
+ *(.glue_7)
+                0x0000000140007ff0                . = ALIGN (0x8)
+ *(SORT_NONE(.fini))
+ *(.gcc_exc)
+                [!provide]                        PROVIDE (etext = .)
+ *(.gcc_except_table)
+
+.data           0x0000000140008000     0x1400
+                0x0000000140008000                __data_start__ = .
+ *(.data)
+ .data          0x0000000140008000       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-gccmain.o)
+ .data          0x0000000140008010       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-xthdloc.o)
+                0x0000000140008010                __globallocalestatus
+ .data          0x0000000140008020       0x20 <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o)
+ .data          0x0000000140008040       0x10 <toolchain>/libmingwex.a(lib64_libmingwex_a-misc.o)
+ *(.data2)
+ *(SORT_BY_NAME(.data$*))
+ *fill*         0x0000000140008050       0x10 
+ .data$bufbss   0x0000000140008060     0x1000 app.o
+                0x0000000140008060                bufbss
+ .data$crc_lut  0x0000000140009060      0x200 app.o
+                0x0000000140009060                crc_lut
+ .data$table    0x0000000140009260      0x100 app.o
+                0x0000000140009260                table
+ *(.jcr)
+                0x0000000140009360                __data_end__ = .
+ *(.data_cygwin_nocopy)
+
+.rdata          0x000000014000a000      0x800
+ *(.rdata)
+ .rdata         0x000000014000a000       0x10 app.o
+ .rdata         0x000000014000a010       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-merr.o)
+                0x000000014000a010                __defaultmatherr
+ .rdata         0x000000014000a020      0x160 <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+ .rdata         0x000000014000a180      0x190 <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o)
+ .rdata         0x000000014000a310       0x90 <toolchain>/libmingwex.a(lib64_libmingwex_a-gdtoa.o)
+ .rdata         0x000000014000a3a0      0x160 <toolchain>/libmingwex.a(lib64_libmingwex_a-misc.o)
+                0x000000014000a3c0                __tens_D2A
+                0x000000014000a480                __tinytens_D2A
+                0x000000014000a4c0                __bigtens_D2A
+ *(SORT_BY_NAME(.rdata$*))
+ .rdata$.refptr.__CTOR_LIST__
+                0x000000014000a500       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-gccmain.o)
+                0x000000014000a500                .refptr.__CTOR_LIST__
+ .rdata$.refptr.__ImageBase
+                0x000000014000a510       0x10 <toolchain>/crt2.o
+                0x000000014000a510                .refptr.__ImageBase
+ .rdata$.refptr.__RUNTIME_PSEUDO_RELOC_LIST_END__
+                0x000000014000a520       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+                0x000000014000a520                .refptr.__RUNTIME_PSEUDO_RELOC_LIST_END__
+ .rdata$.refptr.__RUNTIME_PSEUDO_RELOC_LIST__
+                0x000000014000a530       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+                0x000000014000a530                .refptr.__RUNTIME_PSEUDO_RELOC_LIST__
+ .rdata$.refptr.__globallocalestatus
+                0x000000014000a540       0x10 <toolchain>/crt2.o
+                0x000000014000a540                .refptr.__globallocalestatus
+ .rdata$.refptr.__imp___initenv
+                0x000000014000a550       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p___initenv.o)
+                0x000000014000a550                .refptr.__imp___initenv
+ .rdata$.refptr.__imp___msvcrt_exit
+                0x000000014000a560       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-exit.o)
+                0x000000014000a560                .refptr.__imp___msvcrt_exit
+ .rdata$.refptr.__imp__commode
+                0x000000014000a570       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p__commode.o)
+                0x000000014000a570                .refptr.__imp__commode
+ .rdata$.refptr.__imp__fmode
+                0x000000014000a580       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p__fmode.o)
+                0x000000014000a580                .refptr.__imp__fmode
+ .rdata$.refptr.__imp__fpreset
+                0x000000014000a590       0x10 <toolchain>/libmingwex.a(lib64_libmingwex_a-CRT_fp10.o)
+                0x000000014000a590                .refptr.__imp__fpreset
+ .rdata$.refptr.__mingw_app_type
+                0x000000014000a5a0       0x10 <toolchain>/crt2.o
+                0x000000014000a5a0                .refptr.__mingw_app_type
+ .rdata$.refptr.__native_startup_lock
+                0x000000014000a5b0       0x10 <toolchain>/crt2.o
+                0x000000014000a5b0                .refptr.__native_startup_lock
+ .rdata$.refptr.__native_startup_state
+                0x000000014000a5c0       0x10 <toolchain>/crt2.o
+                0x000000014000a5c0                .refptr.__native_startup_state
+ .rdata$.refptr.__tens_D2A
+                0x000000014000a5d0       0x10 <toolchain>/libmingwex.a(lib64_libmingwex_a-gdtoa.o)
+                0x000000014000a5d0                .refptr.__tens_D2A
+ .rdata$.refptr.__xc_a
+                0x000000014000a5e0       0x10 <toolchain>/crt2.o
+                0x000000014000a5e0                .refptr.__xc_a
+ .rdata$.refptr.__xc_z
+                0x000000014000a5f0       0x10 <toolchain>/crt2.o
+                0x000000014000a5f0                .refptr.__xc_z
+ .rdata$.refptr.__xi_a
+                0x000000014000a600       0x10 <toolchain>/crt2.o
+                0x000000014000a600                .refptr.__xi_a
+ .rdata$.refptr.__xi_z
+                0x000000014000a610       0x10 <toolchain>/crt2.o
+                0x000000014000a610                .refptr.__xi_z
+ .rdata$.refptr._commode
+                0x000000014000a620       0x10 <toolchain>/crt2.o
+                0x000000014000a620                .refptr._commode
+ .rdata$.refptr._dowildcard
+                0x000000014000a630       0x10 <toolchain>/crt2.o
+                0x000000014000a630                .refptr._dowildcard
+ .rdata$.refptr._fmode
+                0x000000014000a640       0x10 <toolchain>/crt2.o
+                0x000000014000a640                .refptr._fmode
+ .rdata$.refptr._newmode
+                0x000000014000a650       0x10 <toolchain>/crt2.o
+                0x000000014000a650                .refptr._newmode
+                0x000000014000a660                . = ALIGN (0x4)
+                0x000000014000a660                __rt_psrelocs_start = .
+ *(.rdata_runtime_pseudo_reloc)
+                0x000000014000a660                __rt_psrelocs_end = .
+                0x000000014000a660                . = ALIGN (0x8)
+                0x000000014000a660                __DELAY_IMPORT_DIRECTORY_start__ = .
+ SORT_BY_NAME(*)(.didat$2)
+ SORT_BY_NAME(*)(.didat$3)
+                0x000000014000a660                __DELAY_IMPORT_DIRECTORY_end__ = .
+                0x000000014000a660                . = (. + (__DELAY_IMPORT_DIRECTORY_end__ - __DELAY_IMPORT_DIRECTORY_start__)?0x20:0x0)
+                0x000000014000a660                . = ALIGN (0x8)
+ SORT_BY_NAME(*)(.didat$4)
+ SORT_BY_NAME(*)(.didat$6)
+ SORT_BY_NAME(*)(.didat$7)
+                0x000000014000a660                . = ALIGN (0x8)
+                0x000000014000a660                ___CTOR_LIST__ = .
+                0x000000014000a660                __CTOR_LIST__ = .
+                0x000000014000a660        0x4 LONG 0xffffffffffffffff
+                0x000000014000a664        0x4 LONG 0xffffffffffffffff
+ *(.ctors)
+ *(.ctor)
+ *(SORT_BY_NAME(.ctors.*))
+ .ctors.65535   0x000000014000a668        0x8 <toolchain>/crtend.o
+                0x000000014000a670        0x4 LONG 0x0
+                0x000000014000a674        0x4 LONG 0x0
+                0x000000014000a678                ___DTOR_LIST__ = .
+                0x000000014000a678                __DTOR_LIST__ = .
+                0x000000014000a678        0x4 LONG 0xffffffffffffffff
+                0x000000014000a67c        0x4 LONG 0xffffffffffffffff
+ *(.dtors)
+ .dtors         0x000000014000a680        0x8 <toolchain>/libmingwex.a(lib64_libmingwex_a-misc.o)
+ *(.dtor)
+ *(SORT_BY_NAME(.dtors.*))
+                0x000000014000a688        0x4 LONG 0x0
+                0x000000014000a68c        0x4 LONG 0x0
+                0x000000014000a690                ___crt_xc_start__ = .
+ *(SORT_BY_NAME(.CRT$XC*))
+ .CRT$XCA       0x000000014000a690        0x8 <toolchain>/libmingw32.a(lib64_libmingw32_a-cinitexe.o)
+                0x000000014000a690                __xc_a
+ .CRT$XCZ       0x000000014000a698        0x8 <toolchain>/libmingw32.a(lib64_libmingw32_a-cinitexe.o)
+                0x000000014000a698                __xc_z
+                0x000000014000a6a0                ___crt_xc_end__ = .
+                0x000000014000a6a0                ___crt_xi_start__ = .
+ *(SORT_BY_NAME(.CRT$XI*))
+ .CRT$XIA       0x000000014000a6a0        0x8 <toolchain>/libmingw32.a(lib64_libmingw32_a-cinitexe.o)
+                0x000000014000a6a0                __xi_a
+ .CRT$XIZ       0x000000014000a6a8        0x8 <toolchain>/libmingw32.a(lib64_libmingw32_a-cinitexe.o)
+                0x000000014000a6a8                __xi_z
+                0x000000014000a6b0                ___crt_xi_end__ = .
+                0x000000014000a6b0                ___crt_xl_start__ = .
+ *(SORT_BY_NAME(.CRT$XL*))
+                0x000000014000a6b0                ___crt_xp_start__ = .
+ *(SORT_BY_NAME(.CRT$XP*))
+                0x000000014000a6b0                ___crt_xp_end__ = .
+                0x000000014000a6b0                ___crt_xt_start__ = .
+ *(SORT_BY_NAME(.CRT$XT*))
+                0x000000014000a6b0                ___crt_xt_end__ = .
+                0x000000014000a6b0                ___crt_xd_start__ = .
+ *(SORT_BY_NAME(.CRT$XD*))
+                0x000000014000a6b0                ___crt_xd_end__ = .
+                0x000000014000a660                ___RUNTIME_PSEUDO_RELOC_LIST_END__ = __rt_psrelocs_end
+                0x000000014000a660                __RUNTIME_PSEUDO_RELOC_LIST_END__ = __rt_psrelocs_end
+                0x000000014000a660                ___RUNTIME_PSEUDO_RELOC_LIST__ = __rt_psrelocs_start
+                0x000000014000a660                __RUNTIME_PSEUDO_RELOC_LIST__ = __rt_psrelocs_start
+
+.eh_frame
+ *(.eh_frame*)
+
+.pdata          0x000000014000b000      0x400
+ *(.pdata*)
+ .pdata         0x000000014000b000       0x60 <toolchain>/crt2.o
+ .pdata         0x000000014000b060       0x18 <toolchain>/crtbegin.o
+ .pdata$compute
+                0x000000014000b078        0xc app.o
+ .pdata$checksum
+                0x000000014000b084        0xc app.o
+ .pdata.startup.main
+                0x000000014000b090        0xc app.o
+ .pdata         0x000000014000b09c       0x24 <toolchain>/libmingw32.a(lib64_libmingw32_a-gccmain.o)
+ .pdata         0x000000014000b0c0        0xc <toolchain>/libmingw32.a(lib64_libmingw32_a-dllargv.o)
+ .pdata         0x000000014000b0cc        0xc <toolchain>/libmingw32.a(lib64_libmingw32_a-merr.o)
+ .pdata         0x000000014000b0d8       0x24 <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+ .pdata         0x000000014000b0fc        0xc <toolchain>/libmingwex.a(lib64_libmingwex_a-__mingw_setusermatherr.o)
+ .pdata         0x000000014000b108        0xc <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_printf.o)
+ .pdata         0x000000014000b114        0xc <toolchain>/libmingwex.a(lib64_libmingwex_a-CRT_fp10.o)
+ .pdata         0x000000014000b120       0xc0 <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o)
+ .pdata         0x000000014000b1e0       0x30 <toolchain>/libmingwex.a(lib64_libmingwex_a-dmisc.o)
+ .pdata         0x000000014000b210        0xc <toolchain>/libmingwex.a(lib64_libmingwex_a-gdtoa.o)
+ .pdata         0x000000014000b21c       0x18 <toolchain>/libmingwex.a(lib64_libmingwex_a-gmisc.o)
+ .pdata         0x000000014000b234       0x9c <toolchain>/libmingwex.a(lib64_libmingwex_a-misc.o)
+ .pdata.exit    0x000000014000b2d0        0xc <toolchain>/libmingwex.a(lib64_libmingwex_a-misc.o)
+ .pdata         0x000000014000b2dc        0xc <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-wcsnlen.o)
+ .pdata         0x000000014000b2e8        0xc <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-strnlen.o)
+ .pdata         0x000000014000b2f4        0xc <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-_initterm_e.o)
+ .pdata         0x000000014000b300        0xc <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p__fmode.o)
+ .pdata         0x000000014000b30c        0xc <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p__commode.o)
+ .pdata         0x000000014000b318        0xc <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p___initenv.o)
+ .pdata         0x000000014000b324       0x18 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-mingw_lock.o)
+ .pdata         0x000000014000b33c       0x18 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-invalid_parameter_handler.o)
+ .pdata         0x000000014000b354        0xc <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-_configthreadlocale.o)
+ .pdata         0x000000014000b360        0xc <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-acrt_iob_func.o)
+ .pdata         0x000000014000b36c        0xc <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-wcrtomb.o)
+ .pdata         0x000000014000b378        0xc <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-mbrtowc.o)
+ .pdata         0x000000014000b384        0xc <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-exit.o)
+ .pdata         0x000000014000b390        0xc <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_wcrtomb_cp.o)
+ .pdata         0x000000014000b39c        0xc <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_mbrtowc_cp.o)
+ .pdata         0x000000014000b3a8        0xc <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_isleadbyte_cp.o)
+ .pdata.startup
+                0x000000014000b3b4        0xc <toolchain>/crtend.o
+
+.xdata          0x000000014000c000      0x400
+ *(.xdata*)
+ .xdata         0x000000014000c000       0x3c <toolchain>/crt2.o
+ .xdata         0x000000014000c03c        0x8 <toolchain>/crtbegin.o
+ .xdata$compute
+                0x000000014000c044        0x4 app.o
+ .xdata$checksum
+                0x000000014000c048        0x4 app.o
+ .xdata.startup.main
+                0x000000014000c04c        0x8 app.o
+ .xdata         0x000000014000c054       0x18 <toolchain>/libmingw32.a(lib64_libmingw32_a-gccmain.o)
+ .xdata         0x000000014000c06c        0x4 <toolchain>/libmingw32.a(lib64_libmingw32_a-dllargv.o)
+ .xdata         0x000000014000c070        0x4 <toolchain>/libmingw32.a(lib64_libmingw32_a-merr.o)
+ .xdata         0x000000014000c074       0x30 <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+ .xdata         0x000000014000c0a4        0x4 <toolchain>/libmingwex.a(lib64_libmingwex_a-__mingw_setusermatherr.o)
+ .xdata         0x000000014000c0a8        0xc <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_printf.o)
+ .xdata         0x000000014000c0b4        0x8 <toolchain>/libmingwex.a(lib64_libmingwex_a-CRT_fp10.o)
+ .xdata         0x000000014000c0bc       0xec <toolchain>/libmingwex.a(lib64_libmingwex_a-mingw_pformat.o)
+ .xdata         0x000000014000c1a8       0x30 <toolchain>/libmingwex.a(lib64_libmingwex_a-dmisc.o)
+ .xdata         0x000000014000c1d8       0x18 <toolchain>/libmingwex.a(lib64_libmingwex_a-gdtoa.o)
+ .xdata         0x000000014000c1f0       0x14 <toolchain>/libmingwex.a(lib64_libmingwex_a-gmisc.o)
+ .xdata         0x000000014000c204       0xa0 <toolchain>/libmingwex.a(lib64_libmingwex_a-misc.o)
+ .xdata.exit    0x000000014000c2a4        0x8 <toolchain>/libmingwex.a(lib64_libmingwex_a-misc.o)
+ .xdata         0x000000014000c2ac        0x4 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-wcsnlen.o)
+ .xdata         0x000000014000c2b0        0x4 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-strnlen.o)
+ .xdata         0x000000014000c2b4        0xc <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-_initterm_e.o)
+ .xdata         0x000000014000c2c0        0x4 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p__fmode.o)
+ .xdata         0x000000014000c2c4        0x4 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p__commode.o)
+ .xdata         0x000000014000c2c8        0x4 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-__p___initenv.o)
+ .xdata         0x000000014000c2cc       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-mingw_lock.o)
+ .xdata         0x000000014000c2dc        0x8 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-invalid_parameter_handler.o)
+ .xdata         0x000000014000c2e4        0x4 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-_configthreadlocale.o)
+ .xdata         0x000000014000c2e8        0x8 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-acrt_iob_func.o)
+ .xdata         0x000000014000c2f0        0xc <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-wcrtomb.o)
+ .xdata         0x000000014000c2fc       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-mbrtowc.o)
+ .xdata         0x000000014000c30c        0x8 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-exit.o)
+ .xdata         0x000000014000c314        0x8 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_wcrtomb_cp.o)
+ .xdata         0x000000014000c31c        0x8 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_mbrtowc_cp.o)
+ .xdata         0x000000014000c324        0x4 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-__mingw_isleadbyte_cp.o)
+ .xdata.startup
+                0x000000014000c328        0x4 <toolchain>/crtend.o
+
+.bss            0x000000014000d000      0xad8
+                0x000000014000d000                __bss_start__ = .
+ *(.bss)
+ .bss           0x000000014000d000       0x20 <toolchain>/crt2.o
+ .bss           0x000000014000d020       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-gccmain.o)
+ .bss           0x000000014000d030       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-natstart.o)
+                0x000000014000d030                __native_startup_lock
+                0x000000014000d038                __native_startup_state
+ .bss           0x000000014000d040       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-wildcard.o)
+                0x000000014000d040                _dowildcard
+ .bss           0x000000014000d050       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-_newmode.o)
+                0x000000014000d050                _newmode
+ .bss           0x000000014000d060       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-xncommod.o)
+                0x000000014000d060                _commode
+ .bss           0x000000014000d070       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-mingw_helpers.o)
+                0x000000014000d070                __mingw_app_type
+ .bss           0x000000014000d080       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+ .bss           0x000000014000d090       0x10 <toolchain>/libmingw32.a(lib64_libmingw32_a-xtxtmode.o)
+                0x000000014000d090                _fmode
+ .bss           0x000000014000d0a0       0x10 <toolchain>/libmingwex.a(lib64_libmingwex_a-__mingw_setusermatherr.o)
+                0x000000014000d0a0                __mingw_usermatherr
+ *fill*         0x000000014000d0b0       0x10 
+ .bss           0x000000014000d0c0      0x9e0 <toolchain>/libmingwex.a(lib64_libmingwex_a-misc.o)
+ .bss           0x000000014000daa0       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_extra_a-invalid_parameter_handler.o)
+ .bss           0x000000014000dab0       0x10 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-mbrtowc.o)
+ *(COMMON)
+ COMMON         0x000000014000dac0       0x10 <toolchain>/crt2.o
+                0x000000014000dac0                __dyn_tls_init_callback
+                0x000000014000dac8                __mingw_register_thread_local_exe_atexit_callback_ptr
+ COMMON         0x000000014000dad0        0x8 <toolchain>/libmsvcrt.a(lib64_libmsvcrt_common_a-exit.o)
+                0x000000014000dad0                __mingw_prepare_thread_local_exe_atexit_callback_ptr
+                0x000000014000dad8                __bss_end__ = .
+
+.edata
+ *(.edata)
+
+/DISCARD/
+ *(.debug$S)
+ *(.debug$T)
+ *(.debug$F)
+ *(.drectve)
+ *(.note.GNU-stack)
+ *(.gnu.lto_*)
+ *(.gnu_object_only)
+
+.idata          0x000000014000e000      0x800
+ SORT_BY_NAME(*)(.idata$2)
+ .idata$2       0x000000014000e000       0x14 <toolchain>/libkernel32.a(libkernel32h.o)
+                0x000000014000e000                _head_lib64_libkernel32_a
+ .idata$2       0x000000014000e014       0x14 <toolchain>/libmsvcrt.a(libmsvcrt_defh.o)
+                0x000000014000e014                _head_lib64_libmsvcrt_def_a
+ SORT_BY_NAME(*)(.idata$3)
+                0x000000014000e028        0x4 LONG 0x0
+                0x000000014000e02c        0x4 LONG 0x0
+                0x000000014000e030        0x4 LONG 0x0
+                0x000000014000e034        0x4 LONG 0x0
+                0x000000014000e038        0x4 LONG 0x0
+                0x000000014000e040                . = ALIGN (0x8)
+ *fill*         0x000000014000e03c        0x4 
+ SORT_BY_NAME(*)(.idata$4)
+ .idata$4       0x000000014000e040        0x0 <toolchain>/libkernel32.a(libkernel32h.o)
+ .idata$4       0x000000014000e040        0x8 <toolchain>/libkernel32.a(libkernel32s00298.o)
+ .idata$4       0x000000014000e048        0x8 <toolchain>/libkernel32.a(libkernel32s00338.o)
+ .idata$4       0x000000014000e050        0x8 <toolchain>/libkernel32.a(libkernel32s00653.o)
+ .idata$4       0x000000014000e058        0x8 <toolchain>/libkernel32.a(libkernel32s00923.o)
+ .idata$4       0x000000014000e060        0x8 <toolchain>/libkernel32.a(libkernel32s00950.o)
+ .idata$4       0x000000014000e068        0x8 <toolchain>/libkernel32.a(libkernel32s01017.o)
+ .idata$4       0x000000014000e070        0x8 <toolchain>/libkernel32.a(libkernel32s01069.o)
+ .idata$4       0x000000014000e078        0x8 <toolchain>/libkernel32.a(libkernel32s01440.o)
+ .idata$4       0x000000014000e080        0x8 <toolchain>/libkernel32.a(libkernel32s01456.o)
+ .idata$4       0x000000014000e088        0x8 <toolchain>/libkernel32.a(libkernel32s01540.o)
+ .idata$4       0x000000014000e090        0x8 <toolchain>/libkernel32.a(libkernel32s01542.o)
+ .idata$4       0x000000014000e098        0x8 <toolchain>/libkernel32.a(libkernel32s01595.o)
+ .idata$4       0x000000014000e0a0        0x8 <toolchain>/libkernel32.a(libkernel32t.o)
+ .idata$4       0x000000014000e0a8        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defh.o)
+ .idata$4       0x000000014000e0a8        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00092.o)
+ .idata$4       0x000000014000e0b0        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00118.o)
+ .idata$4       0x000000014000e0b8        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00121.o)
+ .idata$4       0x000000014000e0c0        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00136.o)
+ .idata$4       0x000000014000e0c8        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00137.o)
+ .idata$4       0x000000014000e0d0        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00138.o)
+ .idata$4       0x000000014000e0d8        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00155.o)
+ .idata$4       0x000000014000e0e0        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00157.o)
+ .idata$4       0x000000014000e0e8        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00190.o)
+ .idata$4       0x000000014000e0f0        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00211.o)
+ .idata$4       0x000000014000e0f8        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00231.o)
+ .idata$4       0x000000014000e100        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00280.o)
+ .idata$4       0x000000014000e108        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00298.o)
+ .idata$4       0x000000014000e110        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00332.o)
+ .idata$4       0x000000014000e118        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00335.o)
+ .idata$4       0x000000014000e120        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00423.o)
+ .idata$4       0x000000014000e128        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00531.o)
+ .idata$4       0x000000014000e130        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00926.o)
+ .idata$4       0x000000014000e138        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01071.o)
+ .idata$4       0x000000014000e140        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01151.o)
+ .idata$4       0x000000014000e148        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01184.o)
+ .idata$4       0x000000014000e150        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01191.o)
+ .idata$4       0x000000014000e158        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01206.o)
+ .idata$4       0x000000014000e160        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01208.o)
+ .idata$4       0x000000014000e168        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01213.o)
+ .idata$4       0x000000014000e170        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01268.o)
+ .idata$4       0x000000014000e178        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01275.o)
+ .idata$4       0x000000014000e180        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01284.o)
+ .idata$4       0x000000014000e188        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01315.o)
+ .idata$4       0x000000014000e190        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01337.o)
+ .idata$4       0x000000014000e198        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01339.o)
+ .idata$4       0x000000014000e1a0        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01372.o)
+ .idata$4       0x000000014000e1a8        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01400.o)
+ .idata$4       0x000000014000e1b0        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_deft.o)
+                0x000000014000e1b8                __IAT_start__ = .
+ SORT_BY_NAME(*)(.idata$5)
+ .idata$5       0x000000014000e1b8        0x0 <toolchain>/libkernel32.a(libkernel32h.o)
+ .idata$5       0x000000014000e1b8        0x8 <toolchain>/libkernel32.a(libkernel32s00298.o)
+                0x000000014000e1b8                __imp_DeleteCriticalSection
+ .idata$5       0x000000014000e1c0        0x8 <toolchain>/libkernel32.a(libkernel32s00338.o)
+                0x000000014000e1c0                __imp_EnterCriticalSection
+ .idata$5       0x000000014000e1c8        0x8 <toolchain>/libkernel32.a(libkernel32s00653.o)
+                0x000000014000e1c8                __imp_GetLastError
+ .idata$5       0x000000014000e1d0        0x8 <toolchain>/libkernel32.a(libkernel32s00923.o)
+                0x000000014000e1d0                __imp_InitializeCriticalSection
+ .idata$5       0x000000014000e1d8        0x8 <toolchain>/libkernel32.a(libkernel32s00950.o)
+                0x000000014000e1d8                __imp_IsDBCSLeadByteEx
+ .idata$5       0x000000014000e1e0        0x8 <toolchain>/libkernel32.a(libkernel32s01017.o)
+                0x000000014000e1e0                __imp_LeaveCriticalSection
+ .idata$5       0x000000014000e1e8        0x8 <toolchain>/libkernel32.a(libkernel32s01069.o)
+                0x000000014000e1e8                __imp_MultiByteToWideChar
+ .idata$5       0x000000014000e1f0        0x8 <toolchain>/libkernel32.a(libkernel32s01440.o)
+                0x000000014000e1f0                __imp_SetUnhandledExceptionFilter
+ .idata$5       0x000000014000e1f8        0x8 <toolchain>/libkernel32.a(libkernel32s01456.o)
+                0x000000014000e1f8                __imp_Sleep
+ .idata$5       0x000000014000e200        0x8 <toolchain>/libkernel32.a(libkernel32s01540.o)
+                0x000000014000e200                __imp_VirtualProtect
+ .idata$5       0x000000014000e208        0x8 <toolchain>/libkernel32.a(libkernel32s01542.o)
+                0x000000014000e208                __imp_VirtualQuery
+ .idata$5       0x000000014000e210        0x8 <toolchain>/libkernel32.a(libkernel32s01595.o)
+                0x000000014000e210                __imp_WideCharToMultiByte
+ .idata$5       0x000000014000e218        0x8 <toolchain>/libkernel32.a(libkernel32t.o)
+ .idata$5       0x000000014000e220        0x0 <toolchain>/libmsvcrt.a(libmsvcrt_defh.o)
+ .idata$5       0x000000014000e220        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00092.o)
+                0x000000014000e220                __imp__XcptFilter
+ .idata$5       0x000000014000e228        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00118.o)
+                0x000000014000e228                __imp____lc_codepage_func
+ .idata$5       0x000000014000e230        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00121.o)
+                0x000000014000e230                __imp____mb_cur_max_func
+ .idata$5       0x000000014000e238        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00136.o)
+                0x000000014000e238                __imp___getmainargs
+ .idata$5       0x000000014000e240        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00137.o)
+                0x000000014000e240                __imp___initenv
+ .idata$5       0x000000014000e248        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00138.o)
+                0x000000014000e248                __imp___iob_func
+ .idata$5       0x000000014000e250        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00155.o)
+                0x000000014000e250                __imp___set_app_type
+ .idata$5       0x000000014000e258        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00157.o)
+                0x000000014000e258                __imp___setusermatherr
+ .idata$5       0x000000014000e260        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00190.o)
+                0x000000014000e260                __imp__amsg_exit
+ .idata$5       0x000000014000e268        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00211.o)
+                0x000000014000e268                __imp__cexit
+ .idata$5       0x000000014000e270        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00231.o)
+                0x000000014000e270                __imp__commode
+ .idata$5       0x000000014000e278        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00280.o)
+                0x000000014000e278                __imp__errno
+ .idata$5       0x000000014000e280        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00298.o)
+                0x000000014000e280                __imp__exit
+ .idata$5       0x000000014000e288        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00332.o)
+                0x000000014000e288                __imp__fmode
+ .idata$5       0x000000014000e290        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00335.o)
+                0x000000014000e290                __imp__fpreset
+ .idata$5       0x000000014000e298        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00423.o)
+                0x000000014000e298                __imp__initterm
+ .idata$5       0x000000014000e2a0        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00531.o)
+                0x000000014000e2a0                __imp__lock
+ .idata$5       0x000000014000e2a8        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00926.o)
+                0x000000014000e2a8                __imp__unlock
+ .idata$5       0x000000014000e2b0        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01071.o)
+                0x000000014000e2b0                __imp__crt_atexit
+ .idata$5       0x000000014000e2b8        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01151.o)
+                0x000000014000e2b8                __imp_abort
+ .idata$5       0x000000014000e2c0        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01184.o)
+                0x000000014000e2c0                __imp___msvcrt_exit
+ .idata$5       0x000000014000e2c8        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01191.o)
+                0x000000014000e2c8                __imp_fflush
+ .idata$5       0x000000014000e2d0        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01206.o)
+                0x000000014000e2d0                __imp_fprintf
+ .idata$5       0x000000014000e2d8        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01208.o)
+                0x000000014000e2d8                __imp_fputc
+ .idata$5       0x000000014000e2e0        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01213.o)
+                0x000000014000e2e0                __imp_free
+ .idata$5       0x000000014000e2e8        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01268.o)
+                0x000000014000e2e8                __imp_localeconv
+ .idata$5       0x000000014000e2f0        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01275.o)
+                0x000000014000e2f0                __imp_malloc
+ .idata$5       0x000000014000e2f8        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01284.o)
+                0x000000014000e2f8                __imp_memcpy
+ .idata$5       0x000000014000e300        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01315.o)
+                0x000000014000e300                __imp_setvbuf
+ .idata$5       0x000000014000e308        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01337.o)
+                0x000000014000e308                __imp_strerror
+ .idata$5       0x000000014000e310        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01339.o)
+                0x000000014000e310                __imp_strlen
+ .idata$5       0x000000014000e318        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01372.o)
+                0x000000014000e318                __imp_vfprintf
+ .idata$5       0x000000014000e320        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01400.o)
+                0x000000014000e320                __imp_wcslen
+ .idata$5       0x000000014000e328        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_deft.o)
+                0x000000014000e330                __IAT_end__ = .
+ SORT_BY_NAME(*)(.idata$6)
+ .idata$6       0x000000014000e330       0x18 <toolchain>/libkernel32.a(libkernel32s00298.o)
+ .idata$6       0x000000014000e348       0x18 <toolchain>/libkernel32.a(libkernel32s00338.o)
+ .idata$6       0x000000014000e360       0x10 <toolchain>/libkernel32.a(libkernel32s00653.o)
+ .idata$6       0x000000014000e370       0x1c <toolchain>/libkernel32.a(libkernel32s00923.o)
+ .idata$6       0x000000014000e38c       0x14 <toolchain>/libkernel32.a(libkernel32s00950.o)
+ .idata$6       0x000000014000e3a0       0x18 <toolchain>/libkernel32.a(libkernel32s01017.o)
+ .idata$6       0x000000014000e3b8       0x16 <toolchain>/libkernel32.a(libkernel32s01069.o)
+ .idata$6       0x000000014000e3ce       0x1e <toolchain>/libkernel32.a(libkernel32s01440.o)
+ .idata$6       0x000000014000e3ec        0x8 <toolchain>/libkernel32.a(libkernel32s01456.o)
+ .idata$6       0x000000014000e3f4       0x12 <toolchain>/libkernel32.a(libkernel32s01540.o)
+ .idata$6       0x000000014000e406       0x10 <toolchain>/libkernel32.a(libkernel32s01542.o)
+ .idata$6       0x000000014000e416       0x16 <toolchain>/libkernel32.a(libkernel32s01595.o)
+ .idata$6       0x000000014000e42c        0xe <toolchain>/libmsvcrt.a(libmsvcrt_defs00092.o)
+ .idata$6       0x000000014000e43a       0x16 <toolchain>/libmsvcrt.a(libmsvcrt_defs00118.o)
+ .idata$6       0x000000014000e450       0x16 <toolchain>/libmsvcrt.a(libmsvcrt_defs00121.o)
+ .idata$6       0x000000014000e466       0x10 <toolchain>/libmsvcrt.a(libmsvcrt_defs00136.o)
+ .idata$6       0x000000014000e476        0xc <toolchain>/libmsvcrt.a(libmsvcrt_defs00137.o)
+ .idata$6       0x000000014000e482        0xe <toolchain>/libmsvcrt.a(libmsvcrt_defs00138.o)
+ .idata$6       0x000000014000e490       0x12 <toolchain>/libmsvcrt.a(libmsvcrt_defs00155.o)
+ .idata$6       0x000000014000e4a2       0x14 <toolchain>/libmsvcrt.a(libmsvcrt_defs00157.o)
+ .idata$6       0x000000014000e4b6        0xe <toolchain>/libmsvcrt.a(libmsvcrt_defs00190.o)
+ .idata$6       0x000000014000e4c4        0xa <toolchain>/libmsvcrt.a(libmsvcrt_defs00211.o)
+ .idata$6       0x000000014000e4ce        0xc <toolchain>/libmsvcrt.a(libmsvcrt_defs00231.o)
+ .idata$6       0x000000014000e4da        0xa <toolchain>/libmsvcrt.a(libmsvcrt_defs00280.o)
+ .idata$6       0x000000014000e4e4        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00298.o)
+ .idata$6       0x000000014000e4ec        0xa <toolchain>/libmsvcrt.a(libmsvcrt_defs00332.o)
+ .idata$6       0x000000014000e4f6        0xc <toolchain>/libmsvcrt.a(libmsvcrt_defs00335.o)
+ .idata$6       0x000000014000e502        0xc <toolchain>/libmsvcrt.a(libmsvcrt_defs00423.o)
+ .idata$6       0x000000014000e50e        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs00531.o)
+ .idata$6       0x000000014000e516        0xa <toolchain>/libmsvcrt.a(libmsvcrt_defs00926.o)
+ .idata$6       0x000000014000e520        0xa <toolchain>/libmsvcrt.a(libmsvcrt_defs01071.o)
+ .idata$6       0x000000014000e52a        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01151.o)
+ .idata$6       0x000000014000e532        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01184.o)
+ .idata$6       0x000000014000e53a        0xa <toolchain>/libmsvcrt.a(libmsvcrt_defs01191.o)
+ .idata$6       0x000000014000e544        0xa <toolchain>/libmsvcrt.a(libmsvcrt_defs01206.o)
+ .idata$6       0x000000014000e54e        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01208.o)
+ .idata$6       0x000000014000e556        0x8 <toolchain>/libmsvcrt.a(libmsvcrt_defs01213.o)
+ .idata$6       0x000000014000e55e        0xe <toolchain>/libmsvcrt.a(libmsvcrt_defs01268.o)
+ .idata$6       0x000000014000e56c        0xa <toolchain>/libmsvcrt.a(libmsvcrt_defs01275.o)
+ .idata$6       0x000000014000e576        0xa <toolchain>/libmsvcrt.a(libmsvcrt_defs01284.o)
+ .idata$6       0x000000014000e580        0xa <toolchain>/libmsvcrt.a(libmsvcrt_defs01315.o)
+ .idata$6       0x000000014000e58a        0xc <toolchain>/libmsvcrt.a(libmsvcrt_defs01337.o)
+ .idata$6       0x000000014000e596        0xa <toolchain>/libmsvcrt.a(libmsvcrt_defs01339.o)
+ .idata$6       0x000000014000e5a0        0xc <toolchain>/libmsvcrt.a(libmsvcrt_defs01372.o)
+ .idata$6       0x000000014000e5ac        0xa <toolchain>/libmsvcrt.a(libmsvcrt_defs01400.o)
+ SORT_BY_NAME(*)(.idata$7)
+ *fill*         0x000000014000e5b6        0x2 
+ .idata$7       0x000000014000e5b8        0x4 <toolchain>/libkernel32.a(libkernel32s00298.o)
+ .idata$7       0x000000014000e5bc        0x4 <toolchain>/libkernel32.a(libkernel32s00338.o)
+ .idata$7       0x000000014000e5c0        0x4 <toolchain>/libkernel32.a(libkernel32s00653.o)
+ .idata$7       0x000000014000e5c4        0x4 <toolchain>/libkernel32.a(libkernel32s00923.o)
+ .idata$7       0x000000014000e5c8        0x4 <toolchain>/libkernel32.a(libkernel32s00950.o)
+ .idata$7       0x000000014000e5cc        0x4 <toolchain>/libkernel32.a(libkernel32s01017.o)
+ .idata$7       0x000000014000e5d0        0x4 <toolchain>/libkernel32.a(libkernel32s01069.o)
+ .idata$7       0x000000014000e5d4        0x4 <toolchain>/libkernel32.a(libkernel32s01440.o)
+ .idata$7       0x000000014000e5d8        0x4 <toolchain>/libkernel32.a(libkernel32s01456.o)
+ .idata$7       0x000000014000e5dc        0x4 <toolchain>/libkernel32.a(libkernel32s01540.o)
+ .idata$7       0x000000014000e5e0        0x4 <toolchain>/libkernel32.a(libkernel32s01542.o)
+ .idata$7       0x000000014000e5e4        0x4 <toolchain>/libkernel32.a(libkernel32s01595.o)
+ .idata$7       0x000000014000e5e8       0x10 <toolchain>/libkernel32.a(libkernel32t.o)
+                0x000000014000e5e8                __lib64_libkernel32_a_iname
+ .idata$7       0x000000014000e5f8        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs00092.o)
+ .idata$7       0x000000014000e5fc        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs00118.o)
+ .idata$7       0x000000014000e600        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs00121.o)
+ .idata$7       0x000000014000e604        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs00136.o)
+ .idata$7       0x000000014000e608        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs00137.o)
+ .idata$7       0x000000014000e60c        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs00138.o)
+ .idata$7       0x000000014000e610        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs00155.o)
+ .idata$7       0x000000014000e614        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs00157.o)
+ .idata$7       0x000000014000e618        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs00190.o)
+ .idata$7       0x000000014000e61c        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs00211.o)
+ .idata$7       0x000000014000e620        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs00231.o)
+ .idata$7       0x000000014000e624        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs00280.o)
+ .idata$7       0x000000014000e628        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs00298.o)
+ .idata$7       0x000000014000e62c        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs00332.o)
+ .idata$7       0x000000014000e630        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs00335.o)
+ .idata$7       0x000000014000e634        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs00423.o)
+ .idata$7       0x000000014000e638        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs00531.o)
+ .idata$7       0x000000014000e63c        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs00926.o)
+ .idata$7       0x000000014000e640        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs01071.o)
+ .idata$7       0x000000014000e644        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs01151.o)
+ .idata$7       0x000000014000e648        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs01184.o)
+ .idata$7       0x000000014000e64c        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs01191.o)
+ .idata$7       0x000000014000e650        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs01206.o)
+ .idata$7       0x000000014000e654        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs01208.o)
+ .idata$7       0x000000014000e658        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs01213.o)
+ .idata$7       0x000000014000e65c        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs01268.o)
+ .idata$7       0x000000014000e660        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs01275.o)
+ .idata$7       0x000000014000e664        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs01284.o)
+ .idata$7       0x000000014000e668        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs01315.o)
+ .idata$7       0x000000014000e66c        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs01337.o)
+ .idata$7       0x000000014000e670        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs01339.o)
+ .idata$7       0x000000014000e674        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs01372.o)
+ .idata$7       0x000000014000e678        0x4 <toolchain>/libmsvcrt.a(libmsvcrt_defs01400.o)
+ .idata$7       0x000000014000e67c        0xc <toolchain>/libmsvcrt.a(libmsvcrt_deft.o)
+                0x000000014000e67c                __lib64_libmsvcrt_def_a_iname
+
+.didat
+ SORT_BY_NAME(*)(.didat$5)
+
+.tls            0x000000014000f000        0x0
+                0x000000014000f000                ___tls_start__ = .
+ *(.tls$AAA)
+ *(.tls)
+ *(.tls$)
+ *(SORT_BY_NAME(.tls$*))
+ *(.tls$ZZZ)
+                0x000000014000f000                ___tls_end__ = .
+
+.endjunk        0x000000014000f000        0x0
+                [!provide]                        PROVIDE (end = .)
+                [!provide]                        PROVIDE (_end = .)
+                0x000000014000f000                __end__ = .
+
+.rsrc           0x000000014000f000      0x400
+ *(.rsrc)
+ .rsrc          0x000000014000f000      0x320 <toolchain>/default-manifest.o
+ *(.rsrc$*)
+
+.reloc          0x0000000140010000      0x200
+ *(.reloc)
+ .reloc         0x0000000140010000       0x44 dll stuff
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.debug_aranges
+ *(.debug_aranges)
+
+.zdebug_aranges
+ *(.zdebug_aranges)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.zdebug_pubnames
+ *(.zdebug_pubnames)
+
+.debug_info
+ *(.debug_info .gnu.linkonce.wi.*)
+
+.zdebug_info
+ *(.zdebug_info .zdebug.gnu.linkonce.wi.*)
+
+.debug_abbrev
+ *(.debug_abbrev)
+
+.zdebug_abbrev
+ *(.zdebug_abbrev)
+
+.debug_line
+ *(.debug_line)
+
+.zdebug_line
+ *(.zdebug_line)
+
+.debug_frame
+ *(.debug_frame*)
+
+.zdebug_frame
+ *(.zdebug_frame*)
+
+.debug_str
+ *(.debug_str)
+
+.zdebug_str
+ *(.zdebug_str)
+
+.debug_loc
+ *(.debug_loc)
+
+.zdebug_loc
+ *(.zdebug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.zdebug_macinfo
+ *(.zdebug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.zdebug_weaknames
+ *(.zdebug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.zdebug_funcnames
+ *(.zdebug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.zdebug_typenames
+ *(.zdebug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.zdebug_varnames
+ *(.zdebug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.zdebug_pubtypes
+ *(.zdebug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.zdebug_ranges
+ *(.zdebug_ranges)
+
+.debug_types
+ *(.debug_types .gnu.linkonce.wt.*)
+
+.zdebug_types
+ *(.zdebug_types .gnu.linkonce.wt.*)
+
+.debug_addr
+ *(.debug_addr)
+
+.zdebug_addr
+ *(.zdebug_addr)
+
+.debug_line_str
+ *(.debug_line_str)
+
+.zdebug_line_str
+ *(.zdebug_line_str)
+
+.debug_loclists
+ *(.debug_loclists)
+
+.zdebug_loclists
+ *(.zdebug_loclists)
+
+.debug_macro
+ *(.debug_macro)
+
+.zdebug_macro
+ *(.zdebug_macro)
+
+.debug_names
+ *(.debug_names)
+
+.zdebug_names
+ *(.zdebug_names)
+
+.debug_rnglists
+ *(.debug_rnglists)
+
+.zdebug_rnglists
+ *(.zdebug_rnglists)
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.zdebug_str_offsets
+ *(.zdebug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+
+.debug_gdb_scripts
+ *(.debug_gdb_scripts)
+
+.zdebug_gdb_scripts
+ *(.zdebug_gdb_scripts)
+OUTPUT(app.elf pei-x86-64)
+LOAD dll stuff

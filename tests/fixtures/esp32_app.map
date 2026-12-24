@@ -1,0 +1,94 @@
+Archive member included to satisfy reference by file (symbol)
+
+esp-idf/freertos/libfreertos.a(tasks.c.obj)
+                              esp-idf/main/libmain.a(main.c.obj) (vTaskDelay)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 esp-idf/main/libmain.a(proto.c.obj)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+iram0_0_seg      0x40080000         0x00020000         xr
+iram0_2_seg      0x400d0020         0x003ffe0          xr
+dram0_0_seg      0x3ffb0000         0x0002c200         rw
+drom0_0_seg      0x3f400020         0x003fffe0         r
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD esp-idf/main/libmain.a
+LOAD esp-idf/freertos/libfreertos.a
+                0x3ffb0000                _data_start = ABSOLUTE (.)
+
+.iram0.vectors  0x40080000      0x403
+                0x40080000                _iram_start = ABSOLUTE (.)
+                0x40080000                _vector_table = ABSOLUTE (.)
+ *(.WindowVectors.text)
+ .WindowVectors.text
+                0x40080000      0x17c esp-idf/xtensa/libxtensa.a(xtensa_vectors.S.obj)
+ *(.DebugExceptionVector.text)
+ .DebugExceptionVector.text
+                0x40080400        0x3 esp-idf/xtensa/libxtensa.a(xtensa_vectors.S.obj)
+                0x40080403                _iram_end = ABSOLUTE (.)
+
+.iram0.text     0x40080404      0x1a4
+                0x40080404                _iram_text_start = ABSOLUTE (.)
+ *(.iram1 .iram1.*)
+ .iram1.0       0x40080404       0x5c esp-idf/freertos/libfreertos.a(port.c.obj)
+                0x40080404                vPortYield
+                0x40080430                vPortExitCritical
+ .iram1.1       0x40080460      0x148 esp-idf/main/libmain.a(isr.c.obj)
+                0x40080460                gpio_isr_handler
+                0x400805a8                _iram_text_end = ABSOLUTE (.)
+
+.flash.text     0x400d0020      0x2d0
+                0x400d0020                _stext = .
+                0x400d0020                _text_start = ABSOLUTE (.)
+ *(.literal .text .literal.* .text.*)
+ .text.app_main
+                0x400d0020       0x58 esp-idf/main/libmain.a(main.c.obj)
+                0x400d0020                app_main
+ .text.sensor_read
+                0x400d0078       0x90 esp-idf/main/libmain.a(sensor.c.obj)
+                0x400d0078                sensor_read
+ .text.parse_packet
+                0x400d0108       0xc4 esp-idf/main/libmain.a(proto.c.obj)
+                0x400d0108                parse_packet
+ .text.vTaskDelay
+                0x400d01cc       0x30 esp-idf/freertos/libfreertos.a(tasks.c.obj)
+                0x400d01cc                vTaskDelay
+ .text          0x400d01fc       0xa0 esp-idf/main/libmain.a(util.c.obj)
+                0x400d01fc                util_crc16
+                0x400d0230                util_hex_dump
+ .text.uart_task
+                0x400d029c       0x54 esp-idf/main/libmain.a(uart.c.obj)
+                0x400d029c                uart_task
+                0x400d02f0                _text_end = ABSOLUTE (.)
+
+.flash.rodata   0x3f400020       0x7c
+                0x3f400020                _rodata_start = ABSOLUTE (.)
+ *(.rodata .rodata.* .sdata2 .sdata2.* .srodata .srodata.*)
+ .rodata.str1.1
+                0x3f400020       0x4c esp-idf/main/libmain.a(proto.c.obj)
+ .rodata.crc_table
+                0x3f40006c       0x30 esp-idf/main/libmain.a(util.c.obj)
+                0x3f40006c                crc_table
+                0x3f40009c                _rodata_end = ABSOLUTE (.)
+
+.dram0.data     0x3ffb0000       0x40 load address 0x400d02f0
+                0x3ffb0000                _data_start = ABSOLUTE (.)
+ *(.data .data.*)
+ .data.g_config
+                0x3ffb0000       0x40 esp-idf/main/libmain.a(main.c.obj)
+                0x3ffb0000                g_config
+                0x3ffb0040                _data_end = ABSOLUTE (.)
+
+.dram0.bss      0x3ffb0040      0x200
+                0x3ffb0040                _bss_start = ABSOLUTE (.)
+ *(.bss .bss.* COMMON)
+ .bss.rx_ring   0x3ffb0040      0x200 esp-idf/main/libmain.a(uart.c.obj)
+                0x3ffb0040                rx_ring
+                0x3ffb0240                _bss_end = ABSOLUTE (.)
+OUTPUT(app.elf elf32-xtensa-le)

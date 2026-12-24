@@ -1,0 +1,215 @@
+{
+  "device": {
+    "name": "ADS1115",
+    "manufacturer": "Texas Instruments",
+    "bus": "i2c",
+    "i2c_addresses": ["0x48", "0x49", "0x4A", "0x4B"],
+    "register_address_bits": 8,
+    "byte_order": "big",
+    "control_byte_command": "unknown",
+    "control_byte_data": "unknown"
+  },
+  "registers": [
+    {
+      "name": "CONVERSION",
+      "address": "0x00",
+      "width_bits": 16,
+      "access": "R",
+      "reset_value": "0x0000",
+      "description": "Result of the last conversion in binary two's complement format.",
+      "source_page": 0,
+      "fields": [
+        {
+          "name": "D",
+          "msb": 15,
+          "lsb": 0,
+          "access": "R",
+          "reset_value": "0x0000",
+          "description": "16-bit conversion result.",
+          "values": []
+        }
+      ]
+    },
+    {
+      "name": "CONFIG",
+      "address": "0x01",
+      "width_bits": 16,
+      "access": "RW",
+      "reset_value": "0x8583",
+      "description": "Configuration register: operating mode, input selection, data rate, full-scale range and comparator modes.",
+      "source_page": 0,
+      "fields": [
+        {
+          "name": "OS",
+          "msb": 15,
+          "lsb": 15,
+          "access": "RW",
+          "reset_value": "0x1",
+          "description": "Operational status or single-shot conversion start. Only writable in power-down state.",
+          "values": [
+            {"name": "BUSY", "value": "0x0", "description": "Read: a conversion is in progress. Write: no effect."},
+            {"name": "START_OR_IDLE", "value": "0x1", "description": "Write: start a single conversion. Read: no conversion in progress."}
+          ]
+        },
+        {
+          "name": "MUX",
+          "msb": 14,
+          "lsb": 12,
+          "access": "RW",
+          "reset_value": "0x0",
+          "description": "Input multiplexer configuration.",
+          "values": [
+            {"name": "AIN0_AIN1", "value": "0x0", "description": "AINP = AIN0, AINN = AIN1"},
+            {"name": "AIN0_AIN3", "value": "0x1", "description": "AINP = AIN0, AINN = AIN3"},
+            {"name": "AIN1_AIN3", "value": "0x2", "description": "AINP = AIN1, AINN = AIN3"},
+            {"name": "AIN2_AIN3", "value": "0x3", "description": "AINP = AIN2, AINN = AIN3"},
+            {"name": "AIN0_GND", "value": "0x4", "description": "AINP = AIN0, AINN = GND"},
+            {"name": "AIN1_GND", "value": "0x5", "description": "AINP = AIN1, AINN = GND"},
+            {"name": "AIN2_GND", "value": "0x6", "description": "AINP = AIN2, AINN = GND"},
+            {"name": "AIN3_GND", "value": "0x7", "description": "AINP = AIN3, AINN = GND"}
+          ]
+        },
+        {
+          "name": "PGA",
+          "msb": 11,
+          "lsb": 9,
+          "access": "RW",
+          "reset_value": "0x2",
+          "description": "Programmable gain amplifier configuration: sets the full-scale range.",
+          "values": [
+            {"name": "FSR_6_144V", "value": "0x0", "description": "FSR = +/-6.144 V"},
+            {"name": "FSR_4_096V", "value": "0x1", "description": "FSR = +/-4.096 V"},
+            {"name": "FSR_2_048V", "value": "0x2", "description": "FSR = +/-2.048 V"},
+            {"name": "FSR_1_024V", "value": "0x3", "description": "FSR = +/-1.024 V"},
+            {"name": "FSR_0_512V", "value": "0x4", "description": "FSR = +/-0.512 V"},
+            {"name": "FSR_0_256V", "value": "0x5", "description": "FSR = +/-0.256 V"},
+            {"name": "FSR_0_256V_ALIAS_6", "value": "0x6", "description": "FSR = +/-0.256 V"},
+            {"name": "FSR_0_256V_ALIAS_7", "value": "0x7", "description": "FSR = +/-0.256 V"}
+          ]
+        },
+        {
+          "name": "MODE",
+          "msb": 8,
+          "lsb": 8,
+          "access": "RW",
+          "reset_value": "0x1",
+          "description": "Device operating mode.",
+          "values": [
+            {"name": "CONTINUOUS", "value": "0x0", "description": "Continuous-conversion mode"},
+            {"name": "SINGLE_SHOT", "value": "0x1", "description": "Single-shot mode or power-down state"}
+          ]
+        },
+        {
+          "name": "DR",
+          "msb": 7,
+          "lsb": 5,
+          "access": "RW",
+          "reset_value": "0x4",
+          "description": "Data rate.",
+          "values": [
+            {"name": "SPS_8", "value": "0x0", "description": "8 samples per second"},
+            {"name": "SPS_16", "value": "0x1", "description": "16 samples per second"},
+            {"name": "SPS_32", "value": "0x2", "description": "32 samples per second"},
+            {"name": "SPS_64", "value": "0x3", "description": "64 samples per second"},
+            {"name": "SPS_128", "value": "0x4", "description": "128 samples per second"},
+            {"name": "SPS_250", "value": "0x5", "description": "250 samples per second"},
+            {"name": "SPS_475", "value": "0x6", "description": "475 samples per second"},
+            {"name": "SPS_860", "value": "0x7", "description": "860 samples per second"}
+          ]
+        },
+        {
+          "name": "COMP_MODE",
+          "msb": 4,
+          "lsb": 4,
+          "access": "RW",
+          "reset_value": "0x0",
+          "description": "Comparator mode.",
+          "values": [
+            {"name": "TRADITIONAL", "value": "0x0", "description": "Traditional comparator"},
+            {"name": "WINDOW", "value": "0x1", "description": "Window comparator"}
+          ]
+        },
+        {
+          "name": "COMP_POL",
+          "msb": 3,
+          "lsb": 3,
+          "access": "RW",
+          "reset_value": "0x0",
+          "description": "Polarity of the ALERT/RDY pin.",
+          "values": [
+            {"name": "ACTIVE_LOW", "value": "0x0", "description": "Active low"},
+            {"name": "ACTIVE_HIGH", "value": "0x1", "description": "Active high"}
+          ]
+        },
+        {
+          "name": "COMP_LAT",
+          "msb": 2,
+          "lsb": 2,
+          "access": "RW",
+          "reset_value": "0x0",
+          "description": "Latching comparator: whether ALERT/RDY stays asserted until data is read.",
+          "values": [
+            {"name": "NON_LATCHING", "value": "0x0", "description": "Nonlatching comparator"},
+            {"name": "LATCHING", "value": "0x1", "description": "Latching comparator"}
+          ]
+        },
+        {
+          "name": "COMP_QUE",
+          "msb": 1,
+          "lsb": 0,
+          "access": "RW",
+          "reset_value": "0x3",
+          "description": "Comparator queue and disable.",
+          "values": [
+            {"name": "ASSERT_AFTER_1", "value": "0x0", "description": "Assert after one conversion"},
+            {"name": "ASSERT_AFTER_2", "value": "0x1", "description": "Assert after two conversions"},
+            {"name": "ASSERT_AFTER_4", "value": "0x2", "description": "Assert after four conversions"},
+            {"name": "DISABLE", "value": "0x3", "description": "Disable comparator and set ALERT/RDY to high impedance"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LO_THRESH",
+      "address": "0x02",
+      "width_bits": 16,
+      "access": "RW",
+      "reset_value": "0x8000",
+      "description": "Low threshold for the comparator, two's complement. Set the Hi_thresh MSB to 1 and the Lo_thresh MSB to 0 to use ALERT/RDY as a conversion-ready pin.",
+      "source_page": 0,
+      "fields": [
+        {
+          "name": "LO_THRESH",
+          "msb": 15,
+          "lsb": 0,
+          "access": "RW",
+          "reset_value": "0x8000",
+          "description": "Low threshold value.",
+          "values": []
+        }
+      ]
+    },
+    {
+      "name": "HI_THRESH",
+      "address": "0x03",
+      "width_bits": 16,
+      "access": "RW",
+      "reset_value": "0x7FFF",
+      "description": "High threshold for the comparator, two's complement.",
+      "source_page": 0,
+      "fields": [
+        {
+          "name": "HI_THRESH",
+          "msb": 15,
+          "lsb": 0,
+          "access": "RW",
+          "reset_value": "0x7FFF",
+          "description": "High threshold value.",
+          "values": []
+        }
+      ]
+    }
+  ],
+  "commands": [],
+  "uncertainties": []
+}

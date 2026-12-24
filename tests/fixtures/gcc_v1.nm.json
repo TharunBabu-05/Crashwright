@@ -1,0 +1,18 @@
+{
+ "bufbss": {
+  "address": 5368741984,
+  "type": "D"
+ },
+ "compute": {
+  "address": 5368741600,
+  "type": "T"
+ },
+ "main": {
+  "address": 5368741632,
+  "type": "T"
+ },
+ "table": {
+  "address": 5368743008,
+  "type": "D"
+ }
+}

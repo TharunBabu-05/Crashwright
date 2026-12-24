@@ -1,0 +1,148 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: Crashwright. An MCP server on AWS Lambda that reads firmware build artifacts from S3.
+
+Parameters:
+  TokenParameterName:
+    Type: String
+    Default: /crashwright/token
+    Description: >
+      Name of an SSM Parameter Store SecureString that holds the bearer token (at least 16 characters).
+      Create it before the first request; CloudFormation cannot create SecureString parameters.
+    AllowedPattern: ^/[A-Za-z0-9_.\-/]{1,200}$
+  ArtifactPrefix:
+    Type: String
+    Default: builds/
+    Description: Key prefix inside the bucket that the server may read and CI may write.
+    AllowedPattern: ^[A-Za-z0-9_.\-/]{1,100}$
+  LogRetentionDays:
+    Type: Number
+    Default: 30
+    AllowedValues: [7, 14, 30, 60, 90, 180, 365]
+
+Globals:
+  Function:
+    Runtime: python3.12
+    Architectures: [arm64]
+    Timeout: 30
+    MemorySize: 512
+
+Resources:
+  ArtifactBucket:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      OwnershipControls:
+        Rules:
+          - ObjectOwnership: BucketOwnerEnforced
+      LifecycleConfiguration:
+        Rules:
+          - Id: expire-old-builds
+            Status: Enabled
+            Prefix: !Ref ArtifactPrefix
+            ExpirationInDays: 365
+            AbortIncompleteMultipartUpload:
+              DaysAfterInitiation: 2
+
+  ArtifactBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref ArtifactBucket
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: DenyInsecureTransport
+            Effect: Deny
+            Principal: "*"
+            Action: s3:*
+            Resource:
+              - !GetAtt ArtifactBucket.Arn
+              - !Sub ${ArtifactBucket.Arn}/*
+            Condition:
+              Bool:
+                aws:SecureTransport: "false"
+
+  FunctionLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub /aws/lambda/${CrashwrightFunction}
+      RetentionInDays: !Ref LogRetentionDays
+
+  CrashwrightFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Description: Crashwright MCP server (Streamable HTTP)
+      CodeUri: src/
+      Handler: crashwright.lambda_handler.handler
+      Environment:
+        Variables:
+          CRASHWRIGHT_S3_BUCKET: !Ref ArtifactBucket
+          CRASHWRIGHT_S3_PREFIX: !Ref ArtifactPrefix
+          CRASHWRIGHT_TOKEN_PARAM: !Ref TokenParameterName
+      Policies:
+        - Version: "2012-10-17"
+          Statement:
+            - Sid: ReadArtifacts
+              Effect: Allow
+              Action: s3:GetObject
+              Resource: !Sub ${ArtifactBucket.Arn}/${ArtifactPrefix}*
+            - Sid: ListArtifacts
+              Effect: Allow
+              Action: s3:ListBucket
+              Resource: !GetAtt ArtifactBucket.Arn
+              Condition:
+                StringLike:
+                  s3:prefix: !Sub ${ArtifactPrefix}*
+            - Sid: ReadToken
+              Effect: Allow
+              Action: ssm:GetParameter
+              Resource: !Sub arn:${AWS::Partition}:ssm:${AWS::Region}:${AWS::AccountId}:parameter${TokenParameterName}
+      FunctionUrlConfig:
+        # The bearer token is checked inside the function. AWS_IAM would need SigV4 signing,
+        # which MCP clients such as Kiro do not do.
+        AuthType: NONE
+
+  FunctionLogWrite:
+    Type: AWS::IAM::Policy
+    Properties:
+      PolicyName: crashwright-log-write
+      Roles:
+        - !Ref CrashwrightFunctionRole
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Action:
+              - logs:CreateLogStream
+              - logs:PutLogEvents
+            Resource: !Sub ${FunctionLogGroup.Arn}:*
+
+  UploadPolicy:
+    Type: AWS::IAM::ManagedPolicy
+    Properties:
+      Description: Attach to the CI role or user that uploads map files.
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Action: s3:PutObject
+            Resource: !Sub ${ArtifactBucket.Arn}/${ArtifactPrefix}*
+
+Outputs:
+  McpUrl:
+    Description: Put this in the "url" field of the Kiro MCP config.
+    Value: !Sub ${CrashwrightFunctionUrl.FunctionUrl}mcp
+  BucketName:
+    Value: !Ref ArtifactBucket
+  UploadPolicyArn:
+    Value: !Ref UploadPolicy
