@@ -197,7 +197,7 @@ Add `-Wl,-Map=build/app.map` to the link step. With ESP-IDF the map is written t
 
 ## ☁️ Deploy on AWS
 
-Needs the [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) and the [AWS SAM CLI](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-sam-cli.html). **This template has been linted with `cfn-lint` but not deployed** (see Limitations).
+Needs the [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) and the [AWS SAM CLI](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-sam-cli.html). The template was deployed once to `ap-south-1` and tested end to end (results below).
 
 ```powershell
 # 1. A bearer token, stored encrypted. CloudFormation cannot create SecureString parameters.
@@ -227,6 +227,19 @@ In CI, attach the stack's `UploadPolicy` (write to `builds/` only) to the role t
 | `TokenParameterName` | `/crashwright/token` | SSM SecureString holding the token (16 characters or more) |
 | `ArtifactPrefix` | `builds/` | Prefix the function may read and CI may write |
 | `LogRetentionDays` | 30 | CloudWatch retention |
+
+### A real run
+
+Deployed with `sam deploy` on 25 Dec 2026 (Mumbai, `ap-south-1`). Five files were copied to the bucket, and [`examples/remote_client.py`](examples/remote_client.py) called the Function URL with the official MCP SDK client in both protocol eras. Both eras returned the same answers:
+
+| Call | Result | Time |
+| --- | --- | --- |
+| `initialize` or `server/discover` | accepted, 2025-11-25 and 2026-07-28 | |
+| `list_artifacts` | the five uploaded files | 148 to 370 ms |
+| `decode_esp_panic` with `esp32_app.map` read from S3 | `LoadProhibited: parse_packet+0x38 <- sensor_read+0x16 <- app_main+0x10` | 95 to 116 ms round trip, 38 to 50 ms inside the function |
+| `map_diff` of the two gcc builds | `bufbss +3072 bytes` | 76 ms inside the function |
+
+CloudWatch showed a cold start of 922 ms (billed 1,005 ms) and 38 to 80 ms per tool call once warm, with 100 MB of the 512 MB used. The log lines hold the tool name, success flag and latency, and no arguments. [`examples/probe_remote.py`](examples/probe_remote.py) checked the edge cases against the live URL: no token and a wrong token both got `401`, a browser `Origin` got `403`, `GET` got `405`, and the name `../ssm/token` was refused as an invalid artifact name. These are single runs by one person, not a benchmark.
 
 **Cost.** A Function URL, Lambda at 512 MB, a small S3 bucket and one SSM standard parameter fall inside or near the AWS free tier for personal use. There is no model, no database and no API Gateway in this stack. Anyone holding the token can invoke the function, so keep the token secret, rotate it by writing a new parameter value (the function re-reads it every 5 minutes), and set an [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-create.html) alert.
 
@@ -267,7 +280,8 @@ CI runs the suite and `cfn-lint` on every push. The 256 tests (255 run on Window
 - [x] ESP-IDF panic decoder for Xtensa and RISC-V, Cortex-M fault decoder, regmap decoder
 - [x] MCP server over stdio and Streamable HTTP, both protocol eras
 - [x] Lambda handler, SAM template, S3 and local artifact stores
-- [ ] A deployment to a real AWS account, and a session with Kiro against it
+- [x] A deployment to a real AWS account, called with the MCP SDK client
+- [ ] A session with Kiro against the deployed function
 - [ ] Real ESP-IDF and arm-none-eabi map files as fixtures
 - [ ] Reading the ELF directly (symbol sizes and static symbols from `.symtab`), so `nearest-symbol` can become exact
 - [ ] DWARF line numbers, so a frame reads `proto.c:88` and not only `parse_packet+0x38`
@@ -275,7 +289,7 @@ CI runs the suite and `cfn-lint` on every push. The 256 tests (255 run on Window
 
 ## ⚠️ Limitations
 
-- **Not deployed.** The SAM template passes `cfn-lint`. It has not been deployed to an AWS account, so IAM, the Function URL, the SSM read and the S3 reads are untested against real AWS. The S3 and SSM code is tested with stand-in clients, not with AWS or moto.
+- **One deployment, one region, one account.** The stack was deployed and called once (see "A real run"). The automated tests of the S3 and SSM code still use stand-in clients, not AWS or moto, and CI does not deploy. Uploading maps from a CI job, token rotation and the `UploadPolicy` were not exercised.
 - **No real embedded maps yet.** The map parser is tested on real gcc output (MinGW on Windows, and the host gcc in CI) and on `nm`. The STM32 and ESP32 map files and the panic dumps in the tests are **written by hand** in the format I know from ld, ESP-IDF and STM32CubeIDE, not produced by those toolchains. The ESP-IDF panic format and the EXCCAUSE and MCAUSE tables come from documentation, not from a board that I crashed.
 - **Not used with a live Kiro session yet.** The server is tested against the official MCP SDK client. The Kiro configuration follows Kiro's documented format, but I have not run Kiro against it.
 - **The 2026-07-28 protocol is new.** It is implemented from the published specification and checked against SDK 2.4.1 only. Server-sent event streams, resources, prompts, subscriptions and sessions are not implemented. Calls are plain request and response.
